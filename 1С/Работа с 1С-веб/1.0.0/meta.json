@@ -1,0 +1,7 @@
+{
+  "name": "Работа с 1С-веб",
+  "description": "Шаблон для взаимодействия с базой 1С-веб",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Запуск робота через Airflow",
+  "description": "Шаблон для запуска робота через Airflow",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

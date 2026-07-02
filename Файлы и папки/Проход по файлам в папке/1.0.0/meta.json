@@ -1,0 +1,7 @@
+{
+  "name": "Проход по файлам в папке",
+  "description": "Шаблон для последовательного прохода по файлам в папке",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

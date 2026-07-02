@@ -1,0 +1,1599 @@
+{
+  "type": "group_block",
+  "id": "*x6shzkrvu#N%rT^8:p9",
+  "fields": {
+    "FIELDVALUE": "Вход в 1С-десктоп"
+  },
+  "inputs": {
+    "DO": {
+      "block": {
+        "type": "try_except",
+        "id": "ML.)[dNbm)7Y8Y48V^]a",
+        "inputs": {
+          "try": {
+            "block": {
+              "type": "group_block",
+              "id": "at]oMW.|)WKhYUio)#LJ",
+              "fields": {
+                "FIELDVALUE": "Инициализация исходных данных"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "4yZUo*,jLVOws+G5;[^g",
+                    "fields": {
+                      "VAR": {
+                        "id": "e;)9}_O2Lm-3KuDQ/B)S",
+                        "name": "path_1c",
+                        "type": ""
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "text",
+                          "id": "YOO]yyF*~oS2e6itI:7)",
+                          "fields": {
+                            "TEXT": "C:\\Program Files (x86)\\1cv8\\common\\1cestart.exe"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "variables_set",
+                        "id": "c}Y3T+e5rn4{c*/0D81u",
+                        "fields": {
+                          "VAR": {
+                            "id": "!pAfNKwjt:d(_qPj{K?e",
+                            "name": "base_1c_start_timeout",
+                            "type": ""
+                          }
+                        },
+                        "inputs": {
+                          "VALUE": {
+                            "block": {
+                              "type": "math_number",
+                              "id": ".Gqw/FynWZLz1]Nb#JvG",
+                              "fields": {
+                                "NUM": 10
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "variables_set",
+                            "id": "Bz1X).gW0#yt$ra`LPHU",
+                            "fields": {
+                              "VAR": {
+                                "id": "%JXEyT630hgAyt3E!tsu",
+                                "name": "base_1c_name",
+                                "type": ""
+                              }
+                            },
+                            "inputs": {
+                              "VALUE": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "XI}L?a4iyCS.KiYFno|a",
+                                  "fields": {
+                                    "TEXT": "База 1С"
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "variables_set",
+                                "id": "+P=T=tM2)1-CBlorU?j5",
+                                "fields": {
+                                  "VAR": {
+                                    "id": ";g^M;fi1SGmHsNKNi(*n",
+                                    "name": "configuration_type_number",
+                                    "type": ""
+                                  }
+                                },
+                                "inputs": {
+                                  "VALUE": {
+                                    "block": {
+                                      "type": "math_number",
+                                      "id": "fymwkQ~(]H=~VX9$X~Tf",
+                                      "fields": {
+                                        "NUM": 0
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "variables_set",
+                                    "id": "hf3d]MF|8N4P:()#m58s",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "slTQ)UQz5B~Qo],]K=H]",
+                                        "name": "base_1c_login",
+                                        "type": ""
+                                      }
+                                    },
+                                    "inputs": {
+                                      "VALUE": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "UCYUqkx{2HI#G8K%6+#F",
+                                          "fields": {
+                                            "TEXT": "user"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "variables_set",
+                                        "id": "dZ@0b:^Dog`90[{_8ln.",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": "3%1R:SHUI!k,#^9y~+~u",
+                                            "name": "base_1c_password",
+                                            "type": ""
+                                          }
+                                        },
+                                        "inputs": {
+                                          "VALUE": {
+                                            "block": {
+                                              "type": "text",
+                                              "id": ",3ENWUn!jp?tgKZ%q|?Q",
+                                              "fields": {
+                                                "TEXT": "password"
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "variables_set",
+                                            "id": "FQuvr^n-:m)(hqEr18Kx",
+                                            "fields": {
+                                              "VAR": {
+                                                "id": "29C5mGE[XKzD01*S/LjA",
+                                                "name": "base_1c_load_timeout",
+                                                "type": ""
+                                              }
+                                            },
+                                            "inputs": {
+                                              "VALUE": {
+                                                "block": {
+                                                  "type": "math_number",
+                                                  "id": "hauCLci(D)z-F_+$j(na",
+                                                  "fields": {
+                                                    "NUM": 120
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "group_block",
+                  "id": "WC6*MQIwA9]Mltoxf}uP",
+                  "fields": {
+                    "FIELDVALUE": "Основная логика"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "comment_block",
+                        "id": "mBFxgGyZpN0[3Y]MBy.0",
+                        "fields": {
+                          "TEXT": "Запуск приложения 1С"
+                        },
+                        "next": {
+                          "block": {
+                            "type": "1c_start_app",
+                            "id": "1o]EkA1YKs}Xik+m$p%r",
+                            "inputs": {
+                              "path": {
+                                "shadow": {
+                                  "type": "text",
+                                  "fields": {
+                                    "TEXT": "C:\\Program Files\\1cv8\\common\\1cestart.exe"
+                                  }
+                                },
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "`#S4?FP8WRlD*L+85T1o",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "e;)9}_O2Lm-3KuDQ/B)S",
+                                      "name": "path_1c",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "controls_if",
+                                "id": "}ZtT4?E/#0KN1xyqf1KQ",
+                                "extraState": {
+                                  "hasElse": true
+                                },
+                                "inputs": {
+                                  "IF0": {
+                                    "block": {
+                                      "type": "Interface_wait_visible_2",
+                                      "id": "eIPLjC0p7QC+6gCPJxoI",
+                                      "extraState": {
+                                        "elementId": "6048901c-e2b8-49e6-8d23-7365e2b0f63d",
+                                        "isUseObjectData": "FALSE"
+                                      },
+                                      "fields": {
+                                        "FIELDVALUE0": true,
+                                        "CHECKBOX_OBJECT_DATA": false,
+                                        "DROPDOWN_MASTER_UI": "6048901c-e2b8-49e6-8d23-7365e2b0f63d"
+                                      },
+                                      "inputs": {
+                                        "VALUE1": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "fields": {
+                                              "NUM": 10
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "variables_get",
+                                            "id": "w~}02|S|Wrrp=pMd{QI8",
+                                            "fields": {
+                                              "VAR": {
+                                                "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                "name": "base_1c_start_timeout",
+                                                "type": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "DO0": {
+                                    "block": {
+                                      "type": "Interface_set_focus_6",
+                                      "id": "YVs2?xDY%u7RAw_pnbor",
+                                      "extraState": {
+                                        "elementId": "6048901c-e2b8-49e6-8d23-7365e2b0f63d",
+                                        "isUseObjectData": "FALSE"
+                                      },
+                                      "fields": {
+                                        "CHECKBOX_OBJECT_DATA": false,
+                                        "DROPDOWN_MASTER_UI": "6048901c-e2b8-49e6-8d23-7365e2b0f63d"
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "Keyboard_applications_hotkeys_3",
+                                          "id": "]lCPjUU:fPA)A66k[=aa",
+                                          "inputs": {
+                                            "tabs": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "text",
+                                                "id": "FsU`)XKfs%w})C/pLnRf",
+                                                "fields": {
+                                                  "TEXT": "Ctrl + f"
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "ELSE": {
+                                    "block": {
+                                      "type": "call_raise",
+                                      "id": "wWz_+z#.c@a_{{nkef5X",
+                                      "inputs": {
+                                        "VALUE": {
+                                          "shadow": {
+                                            "type": "text",
+                                            "fields": {
+                                              "TEXT": ""
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "text",
+                                            "id": "d]-Y93Im8b8F^6#za}d5",
+                                            "fields": {
+                                              "TEXT": "Не прогрузилось окно со списком баз после запуска 1С."
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "comment_block",
+                                    "id": "d2[Ox%X~LQUyQ$pL~.KC",
+                                    "fields": {
+                                      "TEXT": "Поиск базы 1С по названию"
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "controls_if",
+                                        "id": "t7/r=uyWd!86}Ov:UH-]",
+                                        "extraState": {
+                                          "hasElse": true
+                                        },
+                                        "inputs": {
+                                          "IF0": {
+                                            "block": {
+                                              "type": "Interface_wait_visible_2",
+                                              "id": "z+_DalJ,n}IxYe;%`-dG",
+                                              "extraState": {
+                                                "elementId": "dde1d2c6-1a53-471c-9634-e8389a147b2a",
+                                                "isUseObjectData": "FALSE"
+                                              },
+                                              "fields": {
+                                                "FIELDVALUE0": true,
+                                                "CHECKBOX_OBJECT_DATA": false,
+                                                "DROPDOWN_MASTER_UI": "dde1d2c6-1a53-471c-9634-e8389a147b2a"
+                                              },
+                                              "inputs": {
+                                                "VALUE1": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "fields": {
+                                                      "NUM": 10
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "`tsWlRC)UVf*lo.pt8U=",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                        "name": "base_1c_start_timeout",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "DO0": {
+                                            "block": {
+                                              "type": "Keyboard_applications_focus_input_2",
+                                              "id": ";$_x@c#J|R$y:@MD#kA%",
+                                              "inputs": {
+                                                "VALUE1": {
+                                                  "shadow": {
+                                                    "type": "text",
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "Passe=,XV=E|^1,VrR;@",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "%JXEyT630hgAyt3E!tsu",
+                                                        "name": "base_1c_name",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "VALUE2": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "id": "MCu|2O$^CpJC_pC6F;Fr",
+                                                    "fields": {
+                                                      "NUM": 0
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "next": {
+                                                "block": {
+                                                  "type": "mouse_desktop_click_7",
+                                                  "id": "@,N3dwk{+3BQ/WtI[`PC",
+                                                  "extraState": {
+                                                    "elementId": "dde1d2c6-1a53-471c-9634-e8389a147b2a",
+                                                    "isUseObjectData": "FALSE"
+                                                  },
+                                                  "fields": {
+                                                    "FIELDVALUE1": "0",
+                                                    "FIELDVALUE2": true,
+                                                    "CHECKBOX_OBJECT_DATA": false,
+                                                    "DROPDOWN_MASTER_UI": "dde1d2c6-1a53-471c-9634-e8389a147b2a"
+                                                  },
+                                                  "next": {
+                                                    "block": {
+                                                      "type": "Keyboard_applications_hotkeys_3",
+                                                      "id": "l0]2[-*7wWi:?#Gu{z*u",
+                                                      "inputs": {
+                                                        "tabs": {
+                                                          "shadow": {
+                                                            "type": "text",
+                                                            "fields": {
+                                                              "TEXT": ""
+                                                            }
+                                                          },
+                                                          "block": {
+                                                            "type": "text",
+                                                            "id": "MIPqryWY@BYge~vDujUq",
+                                                            "fields": {
+                                                              "TEXT": "Enter"
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "ELSE": {
+                                            "block": {
+                                              "type": "call_raise",
+                                              "id": "(h*V0dcc+L;P!j7KhwI_",
+                                              "inputs": {
+                                                "VALUE": {
+                                                  "shadow": {
+                                                    "type": "text",
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "az=@!)QtMk@a1v;A.y^^",
+                                                    "fields": {
+                                                      "TEXT": "Не прогрузилось окно поиска баз 1C."
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "controls_if",
+                                            "id": "N+Aq-x2IYx2$9N-x*WX=",
+                                            "extraState": {
+                                              "hasElse": true
+                                            },
+                                            "inputs": {
+                                              "IF0": {
+                                                "block": {
+                                                  "type": "Interface_wait_visible_2",
+                                                  "id": "wzvbIoj=2~t./g1vXGb$",
+                                                  "extraState": {
+                                                    "elementId": "f0f46d9b-5393-47a0-a6fc-26512ca2b280",
+                                                    "isUseObjectData": "FALSE"
+                                                  },
+                                                  "fields": {
+                                                    "FIELDVALUE0": true,
+                                                    "CHECKBOX_OBJECT_DATA": false,
+                                                    "DROPDOWN_MASTER_UI": "f0f46d9b-5393-47a0-a6fc-26512ca2b280"
+                                                  },
+                                                  "inputs": {
+                                                    "VALUE1": {
+                                                      "shadow": {
+                                                        "type": "math_number",
+                                                        "fields": {
+                                                          "NUM": 10
+                                                        }
+                                                      },
+                                                      "block": {
+                                                        "type": "variables_get",
+                                                        "id": "7_^BABPI9?QX5QLASMgp",
+                                                        "fields": {
+                                                          "VAR": {
+                                                            "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                            "name": "base_1c_start_timeout",
+                                                            "type": ""
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "DO0": {
+                                                "block": {
+                                                  "type": "mouse_desktop_click_7",
+                                                  "id": "J]?8jF}Jqz7:J|PE@`b1",
+                                                  "extraState": {
+                                                    "elementId": "f0f46d9b-5393-47a0-a6fc-26512ca2b280",
+                                                    "isUseObjectData": "FALSE"
+                                                  },
+                                                  "fields": {
+                                                    "FIELDVALUE1": "1",
+                                                    "FIELDVALUE2": true,
+                                                    "CHECKBOX_OBJECT_DATA": false,
+                                                    "DROPDOWN_MASTER_UI": "f0f46d9b-5393-47a0-a6fc-26512ca2b280"
+                                                  }
+                                                }
+                                              },
+                                              "ELSE": {
+                                                "block": {
+                                                  "type": "call_raise",
+                                                  "id": "b)WQgl;BLH+1HeK9%d/_",
+                                                  "inputs": {
+                                                    "VALUE": {
+                                                      "shadow": {
+                                                        "type": "text",
+                                                        "fields": {
+                                                          "TEXT": ""
+                                                        }
+                                                      },
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "1EAL28H$|j9o,5.NJyV$",
+                                                        "fields": {
+                                                          "TEXT": "Не прогрузилось окно выбора базы."
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "comment_block",
+                                                "id": "mb~n`H34)DUCl=(yGkAa",
+                                                "fields": {
+                                                  "TEXT": "Авторизация в базе 1С"
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "controls_if",
+                                                    "id": "Lj+`Oj192w|;@ahK8U;Q",
+                                                    "extraState": {
+                                                      "elseIfCount": 3,
+                                                      "hasElse": true
+                                                    },
+                                                    "inputs": {
+                                                      "IF0": {
+                                                        "block": {
+                                                          "type": "logic_compare",
+                                                          "id": "V-^?BCk@y$.+x9Q57Awo",
+                                                          "fields": {
+                                                            "OP": "EQ"
+                                                          },
+                                                          "inputs": {
+                                                            "A": {
+                                                              "block": {
+                                                                "type": "variables_get",
+                                                                "id": "PhKrd^(z0669mQ,L%Rkg",
+                                                                "fields": {
+                                                                  "VAR": {
+                                                                    "id": ";g^M;fi1SGmHsNKNi(*n",
+                                                                    "name": "configuration_type_number",
+                                                                    "type": ""
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "B": {
+                                                              "block": {
+                                                                "type": "math_number",
+                                                                "id": ",O4Mqjb;E1t3@lzLVJKJ",
+                                                                "fields": {
+                                                                  "NUM": 0
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "DO0": {
+                                                        "block": {
+                                                          "type": "controls_if",
+                                                          "id": "(gai2JEL?o;kfL/+)~ga",
+                                                          "extraState": {
+                                                            "hasElse": true
+                                                          },
+                                                          "inputs": {
+                                                            "IF0": {
+                                                              "block": {
+                                                                "type": "Interface_wait_visible_2",
+                                                                "id": ",=}wyY#?apnr!X))2tbB",
+                                                                "extraState": {
+                                                                  "elementId": "b6e7c398-237f-48e2-b275-a7714413e975",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE0": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "b6e7c398-237f-48e2-b275-a7714413e975"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "math_number",
+                                                                      "fields": {
+                                                                        "NUM": 10
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "6XiWYleIvu+SbQgkp?/W",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                                          "name": "base_1c_start_timeout",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "DO0": {
+                                                              "block": {
+                                                                "type": "Keyboard_applications_input_6",
+                                                                "id": "irC3-hc/A{3uh,P-_]LV",
+                                                                "extraState": {
+                                                                  "elementId": "b6e7c398-237f-48e2-b275-a7714413e975",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE1": false,
+                                                                  "FIELDVALUE2": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "b6e7c398-237f-48e2-b275-a7714413e975"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "^UT*14KZX.bqk}D.q3X`",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": ",^BDO(xx%.s{@Ng2WwBP",
+                                                                          "name": "login",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "Keyboard_applications_input_6",
+                                                                    "id": "exX_mVrH`Y_sA~0D5Daj",
+                                                                    "extraState": {
+                                                                      "elementId": "a29d7e78-9359-4a84-a2a6-3817cce2bab5",
+                                                                      "isUseObjectData": "FALSE"
+                                                                    },
+                                                                    "fields": {
+                                                                      "FIELDVALUE1": false,
+                                                                      "FIELDVALUE2": true,
+                                                                      "CHECKBOX_OBJECT_DATA": false,
+                                                                      "DROPDOWN_MASTER_UI": "a29d7e78-9359-4a84-a2a6-3817cce2bab5"
+                                                                    },
+                                                                    "inputs": {
+                                                                      "VALUE1": {
+                                                                        "shadow": {
+                                                                          "type": "text",
+                                                                          "fields": {
+                                                                            "TEXT": ""
+                                                                          }
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "variables_get",
+                                                                          "id": "Y4F{kGcU)GK!Zwa8B:n%",
+                                                                          "fields": {
+                                                                            "VAR": {
+                                                                              "id": "}Q.czJ+$.~+1OR-qp4nA",
+                                                                              "name": "password",
+                                                                              "type": ""
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "next": {
+                                                                      "block": {
+                                                                        "type": "mouse_desktop_click_7",
+                                                                        "id": "mHY[-|3jTmAv`QNWh!X(",
+                                                                        "extraState": {
+                                                                          "elementId": "fc4fd3f7-6a0c-4340-92b1-70745a3644f1",
+                                                                          "isUseObjectData": "FALSE"
+                                                                        },
+                                                                        "fields": {
+                                                                          "FIELDVALUE1": "0",
+                                                                          "FIELDVALUE2": true,
+                                                                          "CHECKBOX_OBJECT_DATA": false,
+                                                                          "DROPDOWN_MASTER_UI": "fc4fd3f7-6a0c-4340-92b1-70745a3644f1"
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "ELSE": {
+                                                              "block": {
+                                                                "type": "call_raise",
+                                                                "id": "lMuE]dzI|qK@?DH_A7$A",
+                                                                "inputs": {
+                                                                  "VALUE": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "text",
+                                                                      "id": "OLN}gX`M{81!iU*m/kI3",
+                                                                      "fields": {
+                                                                        "TEXT": "Не прогрузилось окно ввода логина и пароля в 1С."
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "IF1": {
+                                                        "block": {
+                                                          "type": "logic_compare",
+                                                          "id": "v+7)X^til!ud7fjHA;gS",
+                                                          "fields": {
+                                                            "OP": "EQ"
+                                                          },
+                                                          "inputs": {
+                                                            "A": {
+                                                              "block": {
+                                                                "type": "variables_get",
+                                                                "id": ",8E8aqP/F7;:HT-;3L%=",
+                                                                "fields": {
+                                                                  "VAR": {
+                                                                    "id": ";g^M;fi1SGmHsNKNi(*n",
+                                                                    "name": "configuration_type_number",
+                                                                    "type": ""
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "B": {
+                                                              "block": {
+                                                                "type": "math_number",
+                                                                "id": "^[=XHvLrYIvD47^}4+yT",
+                                                                "fields": {
+                                                                  "NUM": 1
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "DO1": {
+                                                        "block": {
+                                                          "type": "controls_if",
+                                                          "id": "tbFQ:04jYb%X[srfa5DR",
+                                                          "extraState": {
+                                                            "hasElse": true
+                                                          },
+                                                          "inputs": {
+                                                            "IF0": {
+                                                              "block": {
+                                                                "type": "Interface_wait_visible_2",
+                                                                "id": "j{2(_8iW.W2pc:|Njret",
+                                                                "extraState": {
+                                                                  "elementId": "3fc931aa-9bd8-449c-a572-bbc843218b4a",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE0": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "3fc931aa-9bd8-449c-a572-bbc843218b4a"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "math_number",
+                                                                      "fields": {
+                                                                        "NUM": 10
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "YL,e#Ky(4y;=@=XGr/(%",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                                          "name": "base_1c_start_timeout",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "DO0": {
+                                                              "block": {
+                                                                "type": "Keyboard_applications_input_6",
+                                                                "id": "U;PLT=;ra%v%9kJ~+|d6",
+                                                                "extraState": {
+                                                                  "elementId": "3fc931aa-9bd8-449c-a572-bbc843218b4a",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE1": false,
+                                                                  "FIELDVALUE2": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "3fc931aa-9bd8-449c-a572-bbc843218b4a"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "fnwh$5b{AJ.RRr.3.M5V",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": ",^BDO(xx%.s{@Ng2WwBP",
+                                                                          "name": "login",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "Keyboard_applications_input_6",
+                                                                    "id": "G9SzK3%0it]_9Lo}L6AD",
+                                                                    "extraState": {
+                                                                      "elementId": "07277c59-e062-47cf-8216-4e17e113464b",
+                                                                      "isUseObjectData": "FALSE"
+                                                                    },
+                                                                    "fields": {
+                                                                      "FIELDVALUE1": false,
+                                                                      "FIELDVALUE2": true,
+                                                                      "CHECKBOX_OBJECT_DATA": false,
+                                                                      "DROPDOWN_MASTER_UI": "07277c59-e062-47cf-8216-4e17e113464b"
+                                                                    },
+                                                                    "inputs": {
+                                                                      "VALUE1": {
+                                                                        "shadow": {
+                                                                          "type": "text",
+                                                                          "fields": {
+                                                                            "TEXT": ""
+                                                                          }
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "variables_get",
+                                                                          "id": "NZPR,~i[5Bd%wg,w5/k1",
+                                                                          "fields": {
+                                                                            "VAR": {
+                                                                              "id": "}Q.czJ+$.~+1OR-qp4nA",
+                                                                              "name": "password",
+                                                                              "type": ""
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "next": {
+                                                                      "block": {
+                                                                        "type": "controls_if",
+                                                                        "id": "1No`lIW7B|!u=@wiO[l,",
+                                                                        "inputs": {
+                                                                          "IF0": {
+                                                                            "block": {
+                                                                              "type": "Interface_exist_element_6",
+                                                                              "id": "7![O/zUs=L:i(#{t6sCy",
+                                                                              "extraState": {
+                                                                                "elementId": "b45a6a3b-826f-47d2-988f-2abc8317e9b7",
+                                                                                "isUseObjectData": "FALSE"
+                                                                              },
+                                                                              "fields": {
+                                                                                "FIELDVALUE0": false,
+                                                                                "CHECKBOX_OBJECT_DATA": false,
+                                                                                "DROPDOWN_MASTER_UI": "b45a6a3b-826f-47d2-988f-2abc8317e9b7"
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          "DO0": {
+                                                                            "block": {
+                                                                              "type": "mouse_desktop_click_7",
+                                                                              "id": "5l~.@c;X#N1ZjSflhEl(",
+                                                                              "extraState": {
+                                                                                "elementId": "b45a6a3b-826f-47d2-988f-2abc8317e9b7",
+                                                                                "isUseObjectData": "FALSE"
+                                                                              },
+                                                                              "fields": {
+                                                                                "FIELDVALUE1": "0",
+                                                                                "FIELDVALUE2": true,
+                                                                                "CHECKBOX_OBJECT_DATA": false,
+                                                                                "DROPDOWN_MASTER_UI": "b45a6a3b-826f-47d2-988f-2abc8317e9b7"
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "next": {
+                                                                          "block": {
+                                                                            "type": "mouse_desktop_click_7",
+                                                                            "id": "Q@+MYs|:Qtjj8qlT?Mqj",
+                                                                            "extraState": {
+                                                                              "elementId": "a1ac754b-9df6-45d1-8f0d-afbcd237eece",
+                                                                              "isUseObjectData": "FALSE"
+                                                                            },
+                                                                            "fields": {
+                                                                              "FIELDVALUE1": "0",
+                                                                              "FIELDVALUE2": true,
+                                                                              "CHECKBOX_OBJECT_DATA": false,
+                                                                              "DROPDOWN_MASTER_UI": "a1ac754b-9df6-45d1-8f0d-afbcd237eece"
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "ELSE": {
+                                                              "block": {
+                                                                "type": "call_raise",
+                                                                "id": "C0mZX%Vv[G.uV%F/4s%Q",
+                                                                "inputs": {
+                                                                  "VALUE": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "text",
+                                                                      "id": "ZEemcJe%Lq+sqHCu^8+R",
+                                                                      "fields": {
+                                                                        "TEXT": "Не прогрузилось окно ввода логина и пароля в 1С."
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "IF2": {
+                                                        "block": {
+                                                          "type": "logic_compare",
+                                                          "id": "Ob(M::BZJhHV_,ZsfxYa",
+                                                          "fields": {
+                                                            "OP": "EQ"
+                                                          },
+                                                          "inputs": {
+                                                            "A": {
+                                                              "block": {
+                                                                "type": "variables_get",
+                                                                "id": "PCy((T1=oFS0PI0Cx:F6",
+                                                                "fields": {
+                                                                  "VAR": {
+                                                                    "id": ";g^M;fi1SGmHsNKNi(*n",
+                                                                    "name": "configuration_type_number",
+                                                                    "type": ""
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "B": {
+                                                              "block": {
+                                                                "type": "math_number",
+                                                                "id": "ttVu^R^Jk*e@K;,PYQr=",
+                                                                "fields": {
+                                                                  "NUM": 2
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "DO2": {
+                                                        "block": {
+                                                          "type": "controls_if",
+                                                          "id": "I{8@V7aYicC~GV,Muc(P",
+                                                          "extraState": {
+                                                            "hasElse": true
+                                                          },
+                                                          "inputs": {
+                                                            "IF0": {
+                                                              "block": {
+                                                                "type": "Interface_wait_visible_2",
+                                                                "id": "dn_h5c/;.SzvH{3KI.Dv",
+                                                                "extraState": {
+                                                                  "elementId": "c70d054a-d3dc-4828-9dc7-c4e727cdfd4f",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE0": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "c70d054a-d3dc-4828-9dc7-c4e727cdfd4f"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "math_number",
+                                                                      "fields": {
+                                                                        "NUM": 10
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "ue$Vo}xmV=9qA*F6m,br",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                                          "name": "base_1c_start_timeout",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "DO0": {
+                                                              "block": {
+                                                                "type": "Keyboard_applications_input_6",
+                                                                "id": "WZmn%1QWd`_4#;,e5teY",
+                                                                "extraState": {
+                                                                  "elementId": "c70d054a-d3dc-4828-9dc7-c4e727cdfd4f",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE1": false,
+                                                                  "FIELDVALUE2": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "c70d054a-d3dc-4828-9dc7-c4e727cdfd4f"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "?S3zrD0bSK|rwMP%$met",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": ",^BDO(xx%.s{@Ng2WwBP",
+                                                                          "name": "login",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "Keyboard_applications_input_6",
+                                                                    "id": "/;)?_K8cMS*z=k-gmpm$",
+                                                                    "extraState": {
+                                                                      "elementId": "a3767380-12f5-4ed1-870b-b9c23b9dd9a6",
+                                                                      "isUseObjectData": "FALSE"
+                                                                    },
+                                                                    "fields": {
+                                                                      "FIELDVALUE1": false,
+                                                                      "FIELDVALUE2": true,
+                                                                      "CHECKBOX_OBJECT_DATA": false,
+                                                                      "DROPDOWN_MASTER_UI": "a3767380-12f5-4ed1-870b-b9c23b9dd9a6"
+                                                                    },
+                                                                    "inputs": {
+                                                                      "VALUE1": {
+                                                                        "shadow": {
+                                                                          "type": "text",
+                                                                          "fields": {
+                                                                            "TEXT": ""
+                                                                          }
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "variables_get",
+                                                                          "id": "Ij!9Z1o_NFqx!dxpI4[Q",
+                                                                          "fields": {
+                                                                            "VAR": {
+                                                                              "id": "}Q.czJ+$.~+1OR-qp4nA",
+                                                                              "name": "password",
+                                                                              "type": ""
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "next": {
+                                                                      "block": {
+                                                                        "type": "mouse_desktop_click_7",
+                                                                        "id": "9P$fg~wj,A6}mT@O7V_f",
+                                                                        "extraState": {
+                                                                          "elementId": "b710ecb7-43e9-4a04-b431-3013493a49b6",
+                                                                          "isUseObjectData": "FALSE"
+                                                                        },
+                                                                        "fields": {
+                                                                          "FIELDVALUE1": "0",
+                                                                          "FIELDVALUE2": true,
+                                                                          "CHECKBOX_OBJECT_DATA": false,
+                                                                          "DROPDOWN_MASTER_UI": "b710ecb7-43e9-4a04-b431-3013493a49b6"
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "ELSE": {
+                                                              "block": {
+                                                                "type": "call_raise",
+                                                                "id": "5y-iAGSu$]zsz:{^Jx]v",
+                                                                "inputs": {
+                                                                  "VALUE": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "text",
+                                                                      "id": "Xmxt8=X:TsFFByn*7=!r",
+                                                                      "fields": {
+                                                                        "TEXT": "Не прогрузилось окно ввода логина и пароля в 1С."
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "IF3": {
+                                                        "block": {
+                                                          "type": "logic_compare",
+                                                          "id": "L_bZ_XG|is(),ezfw^DA",
+                                                          "fields": {
+                                                            "OP": "EQ"
+                                                          },
+                                                          "inputs": {
+                                                            "A": {
+                                                              "block": {
+                                                                "type": "variables_get",
+                                                                "id": "6=U@keFU,+%g_Sw/0$7!",
+                                                                "fields": {
+                                                                  "VAR": {
+                                                                    "id": ";g^M;fi1SGmHsNKNi(*n",
+                                                                    "name": "configuration_type_number",
+                                                                    "type": ""
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "B": {
+                                                              "block": {
+                                                                "type": "math_number",
+                                                                "id": ")4vk4BAFCodz;c}7-%{r",
+                                                                "fields": {
+                                                                  "NUM": 3
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "DO3": {
+                                                        "block": {
+                                                          "type": "controls_if",
+                                                          "id": "Jf4%14-}[+{g)ygctc;/",
+                                                          "extraState": {
+                                                            "hasElse": true
+                                                          },
+                                                          "inputs": {
+                                                            "IF0": {
+                                                              "block": {
+                                                                "type": "Interface_wait_visible_2",
+                                                                "id": "ho*f9BUVJlyu%~--}L%,",
+                                                                "extraState": {
+                                                                  "elementId": "f383d582-8df0-41ea-9c74-eccbffe6db82",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE0": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "f383d582-8df0-41ea-9c74-eccbffe6db82"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "math_number",
+                                                                      "fields": {
+                                                                        "NUM": 10
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "4H(D:LgiXaBUOpFY}]YA",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": "!pAfNKwjt:d(_qPj{K?e",
+                                                                          "name": "base_1c_start_timeout",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "DO0": {
+                                                              "block": {
+                                                                "type": "Keyboard_applications_input_6",
+                                                                "id": "yFmBfpevOd_Rssf)H*W;",
+                                                                "extraState": {
+                                                                  "elementId": "f383d582-8df0-41ea-9c74-eccbffe6db82",
+                                                                  "isUseObjectData": "FALSE"
+                                                                },
+                                                                "fields": {
+                                                                  "FIELDVALUE1": false,
+                                                                  "FIELDVALUE2": true,
+                                                                  "CHECKBOX_OBJECT_DATA": false,
+                                                                  "DROPDOWN_MASTER_UI": "f383d582-8df0-41ea-9c74-eccbffe6db82"
+                                                                },
+                                                                "inputs": {
+                                                                  "VALUE1": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "variables_get",
+                                                                      "id": "JDnn6XuVhpTm]FX2c`u*",
+                                                                      "fields": {
+                                                                        "VAR": {
+                                                                          "id": ",^BDO(xx%.s{@Ng2WwBP",
+                                                                          "name": "login",
+                                                                          "type": ""
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "Keyboard_applications_input_6",
+                                                                    "id": "e3f#X4V@U#ZIB4]SD!j.",
+                                                                    "extraState": {
+                                                                      "elementId": "c27ce0a0-2365-40cd-8280-9aacf9fbced0",
+                                                                      "isUseObjectData": "FALSE"
+                                                                    },
+                                                                    "fields": {
+                                                                      "FIELDVALUE1": false,
+                                                                      "FIELDVALUE2": true,
+                                                                      "CHECKBOX_OBJECT_DATA": false,
+                                                                      "DROPDOWN_MASTER_UI": "c27ce0a0-2365-40cd-8280-9aacf9fbced0"
+                                                                    },
+                                                                    "inputs": {
+                                                                      "VALUE1": {
+                                                                        "shadow": {
+                                                                          "type": "text",
+                                                                          "fields": {
+                                                                            "TEXT": ""
+                                                                          }
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "variables_get",
+                                                                          "id": "7y1wsWh#;xyzhc18cf8O",
+                                                                          "fields": {
+                                                                            "VAR": {
+                                                                              "id": "}Q.czJ+$.~+1OR-qp4nA",
+                                                                              "name": "password",
+                                                                              "type": ""
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "next": {
+                                                                      "block": {
+                                                                        "type": "mouse_desktop_click_7",
+                                                                        "id": "610s~n0cK`43P)se3x+{",
+                                                                        "extraState": {
+                                                                          "elementId": "76ac0f37-927a-449f-bbdc-006385b64238",
+                                                                          "isUseObjectData": "FALSE"
+                                                                        },
+                                                                        "fields": {
+                                                                          "FIELDVALUE1": "0",
+                                                                          "FIELDVALUE2": true,
+                                                                          "CHECKBOX_OBJECT_DATA": false,
+                                                                          "DROPDOWN_MASTER_UI": "76ac0f37-927a-449f-bbdc-006385b64238"
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "ELSE": {
+                                                              "block": {
+                                                                "type": "call_raise",
+                                                                "id": "}Ic2fnZ3)%~(:^59[970",
+                                                                "inputs": {
+                                                                  "VALUE": {
+                                                                    "shadow": {
+                                                                      "type": "text",
+                                                                      "fields": {
+                                                                        "TEXT": ""
+                                                                      }
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "text",
+                                                                      "id": "sycw=V*M?Iq|s,zPOh.{",
+                                                                      "fields": {
+                                                                        "TEXT": "Не прогрузилось окно ввода логина и пароля в 1С."
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "ELSE": {
+                                                        "block": {
+                                                          "type": "call_raise",
+                                                          "id": "yuok!mbRB+)?|8-U1`q$",
+                                                          "inputs": {
+                                                            "VALUE": {
+                                                              "shadow": {
+                                                                "type": "text",
+                                                                "fields": {
+                                                                  "TEXT": ""
+                                                                }
+                                                              },
+                                                              "block": {
+                                                                "type": "text",
+                                                                "id": "il#;rq2dq*P5R{G*Mg$.",
+                                                                "fields": {
+                                                                  "TEXT": "Выбран непредусмотренный номер типа конфигурации 1С."
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "next": {
+                                                      "block": {
+                                                        "type": "comment_block",
+                                                        "id": "^TRq4_F5WtsIc7.]^|(L",
+                                                        "fields": {
+                                                          "TEXT": "Ожидание прогрузки базы 1С после входа в нее"
+                                                        },
+                                                        "next": {
+                                                          "block": {
+                                                            "type": "controls_if",
+                                                            "id": "8~mh-DN5o8jWCqX%LZkn",
+                                                            "inputs": {
+                                                              "IF0": {
+                                                                "block": {
+                                                                  "type": "logic_negate",
+                                                                  "id": "[(@aw9xwA7tEWpzUJsR_",
+                                                                  "inputs": {
+                                                                    "BOOL": {
+                                                                      "block": {
+                                                                        "type": "Interface_wait_visible_2",
+                                                                        "id": "XJ/{itJIi!??w71M!LD=",
+                                                                        "extraState": {
+                                                                          "elementId": "bc98fed6-3f01-4d53-8e43-ab8ba288306c",
+                                                                          "isUseObjectData": "FALSE"
+                                                                        },
+                                                                        "fields": {
+                                                                          "FIELDVALUE0": true,
+                                                                          "CHECKBOX_OBJECT_DATA": false,
+                                                                          "DROPDOWN_MASTER_UI": "bc98fed6-3f01-4d53-8e43-ab8ba288306c"
+                                                                        },
+                                                                        "inputs": {
+                                                                          "VALUE1": {
+                                                                            "shadow": {
+                                                                              "type": "math_number",
+                                                                              "fields": {
+                                                                                "NUM": 10
+                                                                              }
+                                                                            },
+                                                                            "block": {
+                                                                              "type": "variables_get",
+                                                                              "id": "W=.7=}z*0Cw0Yi5bHIFO",
+                                                                              "fields": {
+                                                                                "VAR": {
+                                                                                  "id": "29C5mGE[XKzD01*S/LjA",
+                                                                                  "name": "base_1c_load_timeout",
+                                                                                  "type": ""
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "DO0": {
+                                                                "block": {
+                                                                  "type": "call_raise",
+                                                                  "id": "t}}GvWSpBh08TbF6d][]",
+                                                                  "inputs": {
+                                                                    "VALUE": {
+                                                                      "shadow": {
+                                                                        "type": "text",
+                                                                        "fields": {
+                                                                          "TEXT": ""
+                                                                        }
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "text",
+                                                                        "id": "j=tWk|;}N%HM=y8u5.hJ",
+                                                                        "fields": {
+                                                                          "TEXT": "Не удалось войти в базу 1С"
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "except": {
+            "block": {
+              "type": "write_log",
+              "id": "q$_=TJR7dwSOF7[k5JM4",
+              "fields": {
+                "FIELDVALUE1": "error"
+              },
+              "inputs": {
+                "VALUE1": {
+                  "shadow": {
+                    "type": "text",
+                    "fields": {
+                      "TEXT": ""
+                    }
+                  },
+                  "block": {
+                    "type": "variables_get",
+                    "id": "E)]uYndF,vf:*?0*/$]b",
+                    "fields": {
+                      "VAR": {
+                        "id": "[cmd(KS@+4hF_+[=@%!E",
+                        "name": "error_description",
+                        "type": ""
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "call_raise",
+                  "id": "m@[!%w{hX-^92pJ*c4,0",
+                  "inputs": {
+                    "VALUE": {
+                      "shadow": {
+                        "type": "text",
+                        "fields": {
+                          "TEXT": ""
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "Zkj0cy9SSH^6P2j`NXC6",
+                        "fields": {
+                          "VAR": {
+                            "id": "[cmd(KS@+4hF_+[=@%!E",
+                            "name": "error_description",
+                            "type": ""
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "error_description": {
+            "block": {
+              "type": "variables_get",
+              "id": "!GFs{alVTIK;7hQaI-x}",
+              "fields": {
+                "VAR": {
+                  "id": "[cmd(KS@+4hF_+[=@%!E",
+                  "name": "error_description",
+                  "type": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "type": "group_block",
+  "id": "R8[KtW048pJ1.Le+|9n_",
+  "fields": {
+    "FIELDVALUE": "Взаимодействие с веб-элементом"
+  },
+  "inputs": {
+    "DO": {
+      "block": {
+        "type": "group_block",
+        "id": "(IW7aR%/3`?pAg.n{BBT",
+        "fields": {
+          "FIELDVALUE": "Инициализация исходных данных"
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "variables_set",
+              "id": "_J|5GU#U@Py4EY(+M$`k",
+              "fields": {
+                "VAR": {
+                  "id": "EQLQ,*fHJI8tyXqf@|]T",
+                  "name": "element_xpath",
+                  "type": ""
+                }
+              },
+              "inputs": {
+                "VALUE": {
+                  "block": {
+                    "type": "text",
+                    "id": ":~dwTuDeyFwoY]E+U1$)",
+                    "fields": {
+                      "TEXT": "//body"
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "variables_set",
+                  "id": "i}0Vo`Wh8@w*H+vlkHB1",
+                  "fields": {
+                    "VAR": {
+                      "id": ":]f]2|e/V9F|Q^G@i#NK",
+                      "name": "wait_time",
+                      "type": ""
+                    }
+                  },
+                  "inputs": {
+                    "VALUE": {
+                      "block": {
+                        "type": "math_number",
+                        "id": "p=;f@[1fL:B5xVZ^6qMW",
+                        "fields": {
+                          "NUM": 10
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "variables_set",
+                      "id": "/bSW$#SCX5A.K74[wMeW",
+                      "fields": {
+                        "VAR": {
+                          "id": "-%kj.rFUYAGvEX1S$2;K",
+                          "name": "tab_number",
+                          "type": ""
+                        }
+                      },
+                      "inputs": {
+                        "VALUE": {
+                          "block": {
+                            "type": "math_number",
+                            "id": ",Y(X1clfF^BS`0Yu/6zB",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "next": {
+          "block": {
+            "type": "controls_if",
+            "id": "`yd8Cg*m=,dJDHo]l%:_",
+            "extraState": {
+              "hasElse": true
+            },
+            "inputs": {
+              "IF0": {
+                "block": {
+                  "type": "web_wait_for_element",
+                  "id": "Fa3SqOT-eKGsm!=P4:ye",
+                  "fields": {
+                    "el_type": "XPATH",
+                    "browser_instance": {
+                      "id": "OiSetxeI5M;(|k%N*y`n",
+                      "name": "web_actions",
+                      "type": ""
+                    }
+                  },
+                  "inputs": {
+                    "xpath": {
+                      "shadow": {
+                        "type": "f_string",
+                        "extraState": {},
+                        "fields": {
+                          "TEXT": ""
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "oteg%#LwtU$zwP4b,$(F",
+                        "fields": {
+                          "VAR": {
+                            "id": "EQLQ,*fHJI8tyXqf@|]T",
+                            "name": "element_xpath",
+                            "type": ""
+                          }
+                        }
+                      }
+                    },
+                    "timeout": {
+                      "shadow": {
+                        "type": "math_number",
+                        "fields": {
+                          "NUM": 10
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "40ivN[iiBnX?UN6=crg`",
+                        "fields": {
+                          "VAR": {
+                            "id": ":]f]2|e/V9F|Q^G@i#NK",
+                            "name": "wait_time",
+                            "type": ""
+                          }
+                        }
+                      }
+                    },
+                    "page_numb": {
+                      "shadow": {
+                        "type": "math_number",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "VE9N[pZ=gf4x2j{fc}.)",
+                        "fields": {
+                          "VAR": {
+                            "id": "-%kj.rFUYAGvEX1S$2;K",
+                            "name": "tab_number",
+                            "type": ""
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "DO0": {
+                "block": {
+                  "type": "group_block",
+                  "id": "$|}({8oadx_^7{}9#*iE",
+                  "fields": {
+                    "FIELDVALUE": "Основная логика взаимодействия"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "web_click_element_2",
+                        "id": "Wm/TY`AMZ@q8O7pU.s6$",
+                        "fields": {
+                          "el_type": "XPATH",
+                          "FIELDVALUE0": false,
+                          "FIELDVALUE1": false,
+                          "browser_instance": {
+                            "id": "OiSetxeI5M;(|k%N*y`n",
+                            "name": "web_actions",
+                            "type": ""
+                          }
+                        },
+                        "inputs": {
+                          "xpath": {
+                            "shadow": {
+                              "type": "f_string",
+                              "extraState": {},
+                              "fields": {
+                                "TEXT": ""
+                              }
+                            },
+                            "block": {
+                              "type": "variables_get",
+                              "id": "=ma=?tQ3]IADdkPr/X`B",
+                              "fields": {
+                                "VAR": {
+                                  "id": "EQLQ,*fHJI8tyXqf@|]T",
+                                  "name": "element_xpath",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          },
+                          "page_numb": {
+                            "shadow": {
+                              "type": "math_number",
+                              "fields": {
+                                "NUM": 0
+                              }
+                            },
+                            "block": {
+                              "type": "variables_get",
+                              "id": "QcWVfW:j40V^_($jv-Ym",
+                              "fields": {
+                                "VAR": {
+                                  "id": "-%kj.rFUYAGvEX1S$2;K",
+                                  "name": "tab_number",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "ELSE": {
+                "block": {
+                  "type": "write_log",
+                  "id": "F3*YvJ#m$sH]G*KD}[vk",
+                  "fields": {
+                    "FIELDVALUE1": "error"
+                  },
+                  "inputs": {
+                    "VALUE1": {
+                      "shadow": {
+                        "type": "text",
+                        "fields": {
+                          "TEXT": ""
+                        }
+                      },
+                      "block": {
+                        "type": "text_join",
+                        "id": "V{:{=l%Q}z51*4|Jq~b`",
+                        "extraState": {
+                          "itemCount": 2
+                        },
+                        "inputs": {
+                          "ADD0": {
+                            "block": {
+                              "type": "text",
+                              "id": "R:)9(vB0qM7#E:Vpc!BH",
+                              "fields": {
+                                "TEXT": "Превышено время ожидания элемента: "
+                              }
+                            }
+                          },
+                          "ADD1": {
+                            "block": {
+                              "type": "variables_get",
+                              "id": "V8e4ML#%rcIVkE8_+uTv",
+                              "fields": {
+                                "VAR": {
+                                  "id": "EQLQ,*fHJI8tyXqf@|]T",
+                                  "name": "element_xpath",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "call_raise",
+                      "id": "ggX--E|~*IUuFMdi:/nI",
+                      "inputs": {
+                        "VALUE": {
+                          "shadow": {
+                            "type": "text",
+                            "fields": {
+                              "TEXT": ""
+                            }
+                          },
+                          "block": {
+                            "type": "text_join",
+                            "id": "T.$e)*Y0i],@ljF|fTwS",
+                            "extraState": {
+                              "itemCount": 2
+                            },
+                            "inputs": {
+                              "ADD0": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "9*q?)*~_uy^.s)o|*Rk(",
+                                  "fields": {
+                                    "TEXT": "Превышено время ожидания элемента: "
+                                  }
+                                }
+                              },
+                              "ADD1": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "(tML{DWV?)OF}kN,aSD2",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "EQLQ,*fHJI8tyXqf@|]T",
+                                      "name": "element_xpath",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

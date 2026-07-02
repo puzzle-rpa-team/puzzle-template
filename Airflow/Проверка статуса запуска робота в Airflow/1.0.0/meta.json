@@ -1,0 +1,7 @@
+{
+  "name": "Проверка статуса запуска робота в Airflow",
+  "description": "Шаблон для проверки статуса запуска робота в Airflow",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

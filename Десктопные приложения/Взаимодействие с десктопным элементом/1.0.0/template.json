@@ -1,0 +1,207 @@
+{
+  "type": "group_block",
+  "id": "j+9{5^`??zB*)%Kdf5Q3",
+  "fields": {
+    "FIELDVALUE": "Взаимодействие с десктопным элементом"
+  },
+  "inputs": {
+    "DO": {
+      "block": {
+        "type": "group_block",
+        "id": "zz6BNFf?PLE7F)2@I!xb",
+        "fields": {
+          "FIELDVALUE": "Инициализация исходных данных"
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "variables_set",
+              "id": "lfGa7!xBr^zMp]fI)uL8",
+              "fields": {
+                "VAR": {
+                  "id": ":]f]2|e/V9F|Q^G@i#NK",
+                  "name": "wait_time",
+                  "type": ""
+                }
+              },
+              "inputs": {
+                "VALUE": {
+                  "block": {
+                    "type": "math_number",
+                    "id": "(Ogz1O)95E_3L;KJum8^",
+                    "fields": {
+                      "NUM": 10
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "next": {
+          "block": {
+            "type": "controls_if",
+            "id": "xY_67yc8$-|ioF(^aEJF",
+            "extraState": {
+              "hasElse": true
+            },
+            "inputs": {
+              "IF0": {
+                "block": {
+                  "type": "Interface_wait_visible_2",
+                  "id": "DG;f/3suuu:P89l/Zn!?",
+                  "extraState": {
+                    "elementId": "b1981c4c-e04d-43f8-81c0-f44aa39c6dc4",
+                    "isUseObjectData": "FALSE"
+                  },
+                  "fields": {
+                    "FIELDVALUE0": true,
+                    "CHECKBOX_OBJECT_DATA": false,
+                    "DROPDOWN_MASTER_UI": "b1981c4c-e04d-43f8-81c0-f44aa39c6dc4"
+                  },
+                  "inputs": {
+                    "VALUE1": {
+                      "shadow": {
+                        "type": "math_number",
+                        "fields": {
+                          "NUM": 10
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "4j%j4Y#5XSH.{enL*Ah0",
+                        "fields": {
+                          "VAR": {
+                            "id": ":]f]2|e/V9F|Q^G@i#NK",
+                            "name": "wait_time",
+                            "type": ""
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "DO0": {
+                "block": {
+                  "type": "group_block",
+                  "id": "=!QPvez0EqHXjyxh]!|t",
+                  "fields": {
+                    "FIELDVALUE": "Основная логика взаимодействия"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "mouse_desktop_click_7",
+                        "id": "+|Pw-w6HSsW6mgzb@*WA",
+                        "extraState": {
+                          "elementId": "b1981c4c-e04d-43f8-81c0-f44aa39c6dc4",
+                          "isUseObjectData": "FALSE"
+                        },
+                        "fields": {
+                          "FIELDVALUE1": "0",
+                          "FIELDVALUE2": true,
+                          "CHECKBOX_OBJECT_DATA": false,
+                          "DROPDOWN_MASTER_UI": "b1981c4c-e04d-43f8-81c0-f44aa39c6dc4"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "ELSE": {
+                "block": {
+                  "type": "write_log",
+                  "id": "ExEYFRBb]#JA-mrelLUN",
+                  "fields": {
+                    "FIELDVALUE1": "error"
+                  },
+                  "inputs": {
+                    "VALUE1": {
+                      "shadow": {
+                        "type": "text",
+                        "fields": {
+                          "TEXT": ""
+                        }
+                      },
+                      "block": {
+                        "type": "text_join",
+                        "id": "5nf6/!8r-CkAg*8O_5?|",
+                        "extraState": {
+                          "itemCount": 2
+                        },
+                        "inputs": {
+                          "ADD0": {
+                            "block": {
+                              "type": "text",
+                              "id": "M`26bFkC(B2Yl{t8-Vr@",
+                              "fields": {
+                                "TEXT": "Превышено время ожидания элемента "
+                              }
+                            }
+                          },
+                          "ADD1": {
+                            "block": {
+                              "type": "text",
+                              "id": "24uU_yLl+,)MC$rntsU#",
+                              "fields": {
+                                "TEXT": "desktop_element"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "call_raise",
+                      "id": "#lMm~|Sh1@G2r23w*GDy",
+                      "inputs": {
+                        "VALUE": {
+                          "shadow": {
+                            "type": "text",
+                            "fields": {
+                              "TEXT": ""
+                            }
+                          },
+                          "block": {
+                            "type": "text_join",
+                            "id": "=oit;/})L03BZ~2qq26`",
+                            "extraState": {
+                              "itemCount": 2
+                            },
+                            "inputs": {
+                              "ADD0": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "~b?E.nTM*N=DKVpEa]dD",
+                                  "fields": {
+                                    "TEXT": "Превышено время ожидания элемента "
+                                  }
+                                }
+                              },
+                              "ADD1": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "w746Rt:y+si9+aia.D-`",
+                                  "fields": {
+                                    "TEXT": "desktop_element"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

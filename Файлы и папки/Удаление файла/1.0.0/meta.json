@@ -1,0 +1,7 @@
+{
+  "name": "Удаление файла",
+  "description": "Шаблон для безопасного удаления файла с диска",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

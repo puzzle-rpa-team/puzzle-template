@@ -1,0 +1,7 @@
+{
+  "name": "Сохранение списка из 1С-веб в Excel-файл на диск",
+  "description": "Шаблон для сохранения списка из 1С-веб в Excel-файл на диск",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}

@@ -1,0 +1,613 @@
+{
+  "type": "procedures_defreturn",
+  "id": "4K7GLx38Lv4M3I[OITxB",
+  "extraState": {
+    "procedureId": "I=m~u7/Sip_kOr~4z[R|",
+    "fullSerialization": true,
+    "params": [
+      {
+        "name": "path_to_file",
+        "id": "po.B#n)KC`8KM+AZ%Vl8",
+        "paramId": "x#uWDG_FRw7fMmMu%Vz3"
+      }
+    ]
+  },
+  "icons": {
+    "comment": {
+      "text": "Опишите эту функцию…",
+      "pinned": false,
+      "height": 80,
+      "width": 160
+    }
+  },
+  "fields": {
+    "NAME": "delete_file"
+  },
+  "inputs": {
+    "STACK": {
+      "block": {
+        "type": "try_except",
+        "id": "u+|Itpu~^WaREz/+{S_b",
+        "inputs": {
+          "try": {
+            "block": {
+              "type": "group_block",
+              "id": "/`P=xsp}9DG)g)ZiA4O^",
+              "fields": {
+                "FIELDVALUE": "Инициализация результата выполнения функции"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "dpNpD,RP:htgKyxl):A`",
+                    "fields": {
+                      "VAR": {
+                        "id": "dm4%SCu?%f_-P8F$J3uE",
+                        "name": "execution_result",
+                        "type": ""
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "object",
+                          "id": ",QF1omdM#2ZGtJt~73%E",
+                          "inputs": {
+                            "MEMBERS": {
+                              "block": {
+                                "type": "member",
+                                "id": "m.L1=#MwZ$ytLjc%XDfx",
+                                "fields": {
+                                  "MEMBER_NAME": "status"
+                                },
+                                "inputs": {
+                                  "MEMBER_VALUE": {
+                                    "block": {
+                                      "type": "text",
+                                      "id": "ufR/3br.#{#-tOCrM:SS",
+                                      "fields": {
+                                        "TEXT": "error"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "member",
+                                    "id": "fZ`_:f(nUG0}N-_;|{bL",
+                                    "fields": {
+                                      "MEMBER_NAME": "message"
+                                    },
+                                    "inputs": {
+                                      "MEMBER_VALUE": {
+                                        "block": {
+                                          "type": "text_join",
+                                          "id": "(CJ1#`X-N*Lq0z$*4H0-",
+                                          "extraState": {
+                                            "itemCount": 0
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "member",
+                                        "id": "e8i0n;|KsF38{gC~HHen",
+                                        "fields": {
+                                          "MEMBER_NAME": "data"
+                                        },
+                                        "inputs": {
+                                          "MEMBER_VALUE": {
+                                            "block": {
+                                              "type": "object",
+                                              "id": "J@2`)mDu1t(a?7t4|/5]",
+                                              "inputs": {
+                                                "MEMBERS": {
+                                                  "block": {
+                                                    "type": "member",
+                                                    "id": "k(WncEqFNU74*PwM@t8a",
+                                                    "fields": {
+                                                      "MEMBER_NAME": "path_to_file"
+                                                    },
+                                                    "inputs": {
+                                                      "MEMBER_VALUE": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": "u*7cDZa*J_5z51luHgx^",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                              "name": "path_to_file",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "member",
+                                            "id": "bCThWs#NGqUffQyTlea9",
+                                            "fields": {
+                                              "MEMBER_NAME": "error_description"
+                                            },
+                                            "inputs": {
+                                              "MEMBER_VALUE": {
+                                                "block": {
+                                                  "type": "text_join",
+                                                  "id": "?Tr!f{K@jgf}3(qlDDq^",
+                                                  "extraState": {
+                                                    "itemCount": 0
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "group_block",
+                  "id": "?-e3M9Y{[4O*A,?b~-i)",
+                  "fields": {
+                    "FIELDVALUE": "Основная логика функции"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "controls_if",
+                        "id": "|//)}cy^AW*PzGbDgU%{",
+                        "extraState": {
+                          "hasElse": true
+                        },
+                        "inputs": {
+                          "IF0": {
+                            "block": {
+                              "type": "is_there_a_way_2",
+                              "id": "J#9k+@`|j@{1in-ErM~(",
+                              "inputs": {
+                                "path_file": {
+                                  "shadow": {
+                                    "type": "text",
+                                    "fields": {
+                                      "TEXT": ""
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "BVEIMms[Zjx](3rgxrDQ",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                        "name": "path_to_file",
+                                        "type": ""
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "DO0": {
+                            "block": {
+                              "type": "delete_file_new",
+                              "id": "%iT8;2TR];/6o,um8iA6",
+                              "inputs": {
+                                "path": {
+                                  "shadow": {
+                                    "type": "text",
+                                    "fields": {
+                                      "TEXT": ""
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "M7Xp$Fc4^u=_RX:4)*_:",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                        "name": "path_to_file",
+                                        "type": ""
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "add_to_dict",
+                                  "id": "Z~r]Zf,f{!g^^jL]+!;e",
+                                  "inputs": {
+                                    "dict": {
+                                      "block": {
+                                        "type": "variables_get",
+                                        "id": "Ol^g|F4a;|T^sEAmgJ$F",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": "dm4%SCu?%f_-P8F$J3uE",
+                                            "name": "execution_result",
+                                            "type": ""
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "key": {
+                                      "block": {
+                                        "type": "text",
+                                        "id": "Umjismww|U!m?o5pxA;O",
+                                        "fields": {
+                                          "TEXT": "message"
+                                        }
+                                      }
+                                    },
+                                    "value": {
+                                      "block": {
+                                        "type": "text",
+                                        "id": "a(586r3/)vvl;|TG$C*u",
+                                        "fields": {
+                                          "TEXT": "Файл успешно удален"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "ELSE": {
+                            "block": {
+                              "type": "add_to_dict",
+                              "id": "/:?s-lls{}V,XE(HlaAS",
+                              "inputs": {
+                                "dict": {
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "25Q#5Mw1x,u+Us/y#6[F",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "dm4%SCu?%f_-P8F$J3uE",
+                                        "name": "execution_result",
+                                        "type": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "key": {
+                                  "block": {
+                                    "type": "text",
+                                    "id": "+y0m/0zoq]J*K$~2qXjv",
+                                    "fields": {
+                                      "TEXT": "message"
+                                    }
+                                  }
+                                },
+                                "value": {
+                                  "block": {
+                                    "type": "text",
+                                    "id": "Nh(w=RfI**BGAzM8h@#K",
+                                    "fields": {
+                                      "TEXT": "Файл не удален, так как не найден по указанному пути"
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "write_log",
+                                  "id": "G)}XUU*O:~/~Ca-5h?qf",
+                                  "fields": {
+                                    "FIELDVALUE1": "warning"
+                                  },
+                                  "inputs": {
+                                    "VALUE1": {
+                                      "shadow": {
+                                        "type": "text",
+                                        "fields": {
+                                          "TEXT": ""
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "text_join",
+                                        "id": "nKTT2Hs(SQk/mDr#J@Wd",
+                                        "extraState": {
+                                          "itemCount": 3
+                                        },
+                                        "inputs": {
+                                          "ADD0": {
+                                            "block": {
+                                              "type": "text",
+                                              "id": "OU,.I:3}4QBuB7%kUS(K",
+                                              "fields": {
+                                                "TEXT": "Файл по пути "
+                                              }
+                                            }
+                                          },
+                                          "ADD1": {
+                                            "block": {
+                                              "type": "variables_get",
+                                              "id": "?wWNMYl52:7S?^o~~vzV",
+                                              "fields": {
+                                                "VAR": {
+                                                  "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                  "name": "path_to_file",
+                                                  "type": ""
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "ADD2": {
+                                            "block": {
+                                              "type": "text",
+                                              "id": "K3MvxljTU=gN@#5}kpG5",
+                                              "fields": {
+                                                "TEXT": " удален не будет, так как не найден по указанному пути."
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "add_to_dict",
+                            "id": "1Z,V.HY$%[.%a07,^Rlt",
+                            "inputs": {
+                              "dict": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "ADVmfA.gM}s}f-5JVhqb",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "dm4%SCu?%f_-P8F$J3uE",
+                                      "name": "execution_result",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              },
+                              "key": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "P`RxtXwTQ82/qjYMjl*M",
+                                  "fields": {
+                                    "TEXT": "status"
+                                  }
+                                }
+                              },
+                              "value": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "?A=qA@k]:W6=msY$TZfU",
+                                  "fields": {
+                                    "TEXT": "success"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "except": {
+            "block": {
+              "type": "group_block",
+              "id": "rvVVv[JMuIMq~z90~qMy",
+              "fields": {
+                "FIELDVALUE": "Обработка ошибки"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "add_to_dict",
+                    "id": "tuS#C_]B[cr3iEI4OE]5",
+                    "inputs": {
+                      "dict": {
+                        "block": {
+                          "type": "variables_get",
+                          "id": "ZG)6F1l3b0)hk]/u0WlJ",
+                          "fields": {
+                            "VAR": {
+                              "id": "dm4%SCu?%f_-P8F$J3uE",
+                              "name": "execution_result",
+                              "type": ""
+                            }
+                          }
+                        }
+                      },
+                      "key": {
+                        "block": {
+                          "type": "text",
+                          "id": "sMKiZUrnW~khO|S#c9/z",
+                          "fields": {
+                            "TEXT": "message"
+                          }
+                        }
+                      },
+                      "value": {
+                        "block": {
+                          "type": "text",
+                          "id": "fhAAxj?nS{jnr!g{;Reb",
+                          "fields": {
+                            "TEXT": "Ошибка при удалении файла"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "add_to_dict",
+                        "id": "-0;4?js#fF0)=$Bc[YC,",
+                        "inputs": {
+                          "dict": {
+                            "block": {
+                              "type": "variables_get",
+                              "id": "$h1RbLVZ;U;p|0J/;yqb",
+                              "fields": {
+                                "VAR": {
+                                  "id": "dm4%SCu?%f_-P8F$J3uE",
+                                  "name": "execution_result",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          },
+                          "key": {
+                            "block": {
+                              "type": "text",
+                              "id": "$F;$Z,q8rSh1Dw{$0tbF",
+                              "fields": {
+                                "TEXT": "status"
+                              }
+                            }
+                          },
+                          "value": {
+                            "block": {
+                              "type": "text",
+                              "id": "$)Dt1[?es.~HmHrYe6?N",
+                              "fields": {
+                                "TEXT": "error"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "add_to_dict",
+                            "id": "DV-,O+Z$s{N;EYZX8)^_",
+                            "inputs": {
+                              "dict": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "TJZayO%_{CZPX=H;(*MJ",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "dm4%SCu?%f_-P8F$J3uE",
+                                      "name": "execution_result",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              },
+                              "key": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "qh[NLY/_Yp^:g+Bcqw$D",
+                                  "fields": {
+                                    "TEXT": "error_description"
+                                  }
+                                }
+                              },
+                              "value": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "Ifa5!cD/h2H1UC(KD]-H",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "|[WGN+D|*z`h=9tM}O^4",
+                                      "name": "error_description",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "write_log",
+                                "id": "nW@PxfpNHwwLpE_|L1UP",
+                                "fields": {
+                                  "FIELDVALUE1": "error"
+                                },
+                                "inputs": {
+                                  "VALUE1": {
+                                    "shadow": {
+                                      "type": "text",
+                                      "fields": {
+                                        "TEXT": ""
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "variables_get",
+                                      "id": "{Caa*8Z2%i_T(hu8uVI|",
+                                      "fields": {
+                                        "VAR": {
+                                          "id": "|[WGN+D|*z`h=9tM}O^4",
+                                          "name": "error_description",
+                                          "type": ""
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "error_description": {
+            "block": {
+              "type": "variables_get",
+              "id": "Gg3-}G*GtXAP!CZ,_Zo;",
+              "fields": {
+                "VAR": {
+                  "id": "|[WGN+D|*z`h=9tM}O^4",
+                  "name": "error_description",
+                  "type": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "RETURN": {
+      "block": {
+        "type": "variables_get",
+        "id": "]?`rWBWRV}%[%To8(UhO",
+        "fields": {
+          "VAR": {
+            "id": "dm4%SCu?%f_-P8F$J3uE",
+            "name": "execution_result",
+            "type": ""
+          }
+        }
+      }
+    }
+  }
+}

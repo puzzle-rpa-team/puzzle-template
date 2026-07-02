@@ -1,0 +1,916 @@
+{
+  "type": "procedures_defreturn",
+  "id": "E)3rg/|=[56o:Y^W?7PY",
+  "extraState": {
+    "procedureId": "};+m?0303b?h.L|;k]{@",
+    "fullSerialization": true,
+    "params": [
+      {
+        "name": "path_to_file",
+        "id": "po.B#n)KC`8KM+AZ%Vl8",
+        "paramId": "[8Q7n7Z!-@V)P0y]j21}"
+      },
+      {
+        "name": "recreate",
+        "id": "2^yRKw.EGWE,l(3[cu1w",
+        "paramId": "ILvx0v*m!bK,{,5cUcWh"
+      },
+      {
+        "name": "text_into_file",
+        "id": "Ycr5q}0xYGE)D`7X#P#v",
+        "paramId": "opx|!4(8=Il=O=YGza/m"
+      },
+      {
+        "name": "encoding",
+        "id": "^5$Z)01Eu`3Ym^._T^P{",
+        "paramId": "F:GgFfvr0+;y|^%k^}:H"
+      }
+    ]
+  },
+  "icons": {
+    "comment": {
+      "text": "Опишите эту функцию…",
+      "pinned": false,
+      "height": 80,
+      "width": 160
+    }
+  },
+  "fields": {
+    "NAME": "create_file"
+  },
+  "inputs": {
+    "STACK": {
+      "block": {
+        "type": "try_except",
+        "id": "lYJ0{@Oq5.a/y8iTwJNM",
+        "inputs": {
+          "try": {
+            "block": {
+              "type": "group_block",
+              "id": ".RgbHOlvm0V]vSB,yeZS",
+              "fields": {
+                "FIELDVALUE": "Инициализация результата выполнения функции"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "__gCN0*NCJ11#=m*Fb@?",
+                    "fields": {
+                      "VAR": {
+                        "id": ";UgE%tyG,[sxc:u;8/Z`",
+                        "name": "execution_result",
+                        "type": ""
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "object",
+                          "id": "z2#E}lx4=w(6T+sFBMwm",
+                          "inputs": {
+                            "MEMBERS": {
+                              "block": {
+                                "type": "member",
+                                "id": "5yv=a3/27yd/$kk-[c@-",
+                                "fields": {
+                                  "MEMBER_NAME": "status"
+                                },
+                                "inputs": {
+                                  "MEMBER_VALUE": {
+                                    "block": {
+                                      "type": "text",
+                                      "id": "wSKch0)^(vJoZR0~T4Ye",
+                                      "fields": {
+                                        "TEXT": "error"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "member",
+                                    "id": "ilk1i8Dr?,L7dX%IUFhN",
+                                    "fields": {
+                                      "MEMBER_NAME": "message"
+                                    },
+                                    "inputs": {
+                                      "MEMBER_VALUE": {
+                                        "block": {
+                                          "type": "text_join",
+                                          "id": "[`f^o~I)MG1:$gLKm{@/",
+                                          "extraState": {
+                                            "itemCount": 0
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "member",
+                                        "id": "M^n=~x21FTR{e$UWq/i.",
+                                        "fields": {
+                                          "MEMBER_NAME": "data"
+                                        },
+                                        "inputs": {
+                                          "MEMBER_VALUE": {
+                                            "block": {
+                                              "type": "object",
+                                              "id": "e4=i3h7@dF_(U`eYe,-O",
+                                              "inputs": {
+                                                "MEMBERS": {
+                                                  "block": {
+                                                    "type": "member",
+                                                    "id": "jw^QG%7*MNI?_nbr81qW",
+                                                    "fields": {
+                                                      "MEMBER_NAME": "path_to_file"
+                                                    },
+                                                    "inputs": {
+                                                      "MEMBER_VALUE": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": "7Np[F]4(?+VFRDJaOO8z",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                              "name": "path_to_file",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "member",
+                                            "id": "pWdLjEtAz.CNSS~u?u:}",
+                                            "fields": {
+                                              "MEMBER_NAME": "error_description"
+                                            },
+                                            "inputs": {
+                                              "MEMBER_VALUE": {
+                                                "block": {
+                                                  "type": "text_join",
+                                                  "id": "~Xgx+zDd9%E*q,CQqshR",
+                                                  "extraState": {
+                                                    "itemCount": 0
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "group_block",
+                  "id": "uIs7*qTnI9LGEktF?8{1",
+                  "fields": {
+                    "FIELDVALUE": "Основная логика функции"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "controls_if",
+                        "id": "bB8a}HJv;^{^m_BmHSDN",
+                        "extraState": {
+                          "hasElse": true
+                        },
+                        "inputs": {
+                          "IF0": {
+                            "block": {
+                              "type": "logic_operation",
+                              "id": "#W+Qb1T[NbQdRg@:Dj*E",
+                              "inline": false,
+                              "fields": {
+                                "OP": "OR"
+                              },
+                              "inputs": {
+                                "A": {
+                                  "block": {
+                                    "type": "logic_negate",
+                                    "id": "]~YC@Ljf=r2f6Qx.7g,!",
+                                    "inputs": {
+                                      "BOOL": {
+                                        "block": {
+                                          "type": "is_there_a_way_2",
+                                          "id": "H6)JjtL;{A3NLG9Iw_wo",
+                                          "inputs": {
+                                            "path_file": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "variables_get",
+                                                "id": "qs{Le/8ft85G=J0FZKUa",
+                                                "fields": {
+                                                  "VAR": {
+                                                    "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                    "name": "path_to_file",
+                                                    "type": ""
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "B": {
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "EqB=^5x@oy:@+}hA0;8g",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "2^yRKw.EGWE,l(3[cu1w",
+                                        "name": "recreate",
+                                        "type": ""
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "DO0": {
+                            "block": {
+                              "type": "controls_if",
+                              "id": "0j4bWzOB*jP@AC!zNM)K",
+                              "extraState": {
+                                "hasElse": true
+                              },
+                              "inputs": {
+                                "IF0": {
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "Lsb0KBYu+F0h@-8]OnrA",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "Ycr5q}0xYGE)D`7X#P#v",
+                                        "name": "text_into_file",
+                                        "type": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "DO0": {
+                                  "block": {
+                                    "type": "create_file_folder_2",
+                                    "id": ";/jFav#Vp(9J#@`4wKTn",
+                                    "fields": {
+                                      "fieldsCount": "_",
+                                      "FIELDVALUE1": true
+                                    },
+                                    "inputs": {
+                                      "path_file": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "fields": {
+                                            "TEXT": ""
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "6}C.6pDoF4LU#$G9z?RX",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                              "name": "path_to_file",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "VALUE1": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "fields": {
+                                            "TEXT": ""
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "B%b-Y`JNWr@c@j/bfL.9",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "Ycr5q}0xYGE)D`7X#P#v",
+                                              "name": "text_into_file",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "VALUE2": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "fields": {
+                                            "TEXT": "utf-8"
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "q;NG-R/)`^(~lcBUh;6]",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "^5$Z)01Eu`3Ym^._T^P{",
+                                              "name": "encoding",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "ELSE": {
+                                  "block": {
+                                    "type": "create_file_folder_2",
+                                    "id": "f*++A7[lLIuw3M|i].}?",
+                                    "fields": {
+                                      "fieldsCount": "_",
+                                      "FIELDVALUE1": false
+                                    },
+                                    "inputs": {
+                                      "path_file": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "fields": {
+                                            "TEXT": ""
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "3l#Ai2)l?wdaQP:X)%K)",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                              "name": "path_to_file",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "VALUE1": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "id": "qo5-w4v~?UChm/dwL{Y{",
+                                          "fields": {
+                                            "TEXT": ""
+                                          }
+                                        }
+                                      },
+                                      "VALUE2": {
+                                        "shadow": {
+                                          "type": "text",
+                                          "fields": {
+                                            "TEXT": "utf-8"
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "Wz4R5;d=L9MGGA7l8mGr",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "^5$Z)01Eu`3Ym^._T^P{",
+                                              "name": "encoding",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "add_to_dict",
+                                  "id": "AKKWBk_lQmS?429yqbAn",
+                                  "inputs": {
+                                    "dict": {
+                                      "block": {
+                                        "type": "variables_get",
+                                        "id": "IVPp$AC,ZoF81fJl(:jO",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                            "name": "execution_result",
+                                            "type": ""
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "key": {
+                                      "block": {
+                                        "type": "text",
+                                        "id": "bf-JBnA{Y/Xl*/Cx$rMl",
+                                        "fields": {
+                                          "TEXT": "message"
+                                        }
+                                      }
+                                    },
+                                    "value": {
+                                      "block": {
+                                        "type": "text",
+                                        "id": "Xss]x~Vj0IaLY7*~*.pG",
+                                        "fields": {
+                                          "TEXT": "Файл успешно создан"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "ELSE": {
+                            "block": {
+                              "type": "controls_if",
+                              "id": "T8IaG=LWx?hhd;2v%zLL",
+                              "extraState": {
+                                "hasElse": true
+                              },
+                              "inputs": {
+                                "IF0": {
+                                  "block": {
+                                    "type": "logic_negate",
+                                    "id": "#`.yBO.,H8k+IZQuhA-}",
+                                    "inputs": {
+                                      "BOOL": {
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": ":BFo[UAEw$(Q~]z]!mZm",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "2^yRKw.EGWE,l(3[cu1w",
+                                              "name": "recreate",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "DO0": {
+                                  "block": {
+                                    "type": "add_to_dict",
+                                    "id": "gBnnoI(2Yv*2y)r7*VNE",
+                                    "inputs": {
+                                      "dict": {
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "IsF]q9Grk6(6:I+9NHfW",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                              "name": "execution_result",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "key": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "F_1gtl^xVFo/4+keBIqF",
+                                          "fields": {
+                                            "TEXT": "message"
+                                          }
+                                        }
+                                      },
+                                      "value": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "CM9a3Ql#lSR9)7U+ggtF",
+                                          "fields": {
+                                            "TEXT": "Файл не создан, так как его перезапись запрещена"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "write_log",
+                                        "id": ":AJ`p!N1fkt#b)(-2VUk",
+                                        "fields": {
+                                          "FIELDVALUE1": "warning"
+                                        },
+                                        "inputs": {
+                                          "VALUE1": {
+                                            "shadow": {
+                                              "type": "text",
+                                              "fields": {
+                                                "TEXT": ""
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "text_join",
+                                              "id": "R@TU[f^pPikIYN+E9b.X",
+                                              "extraState": {
+                                                "itemCount": 3
+                                              },
+                                              "inputs": {
+                                                "ADD0": {
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "nMk6W[l)G}_KaN6qiwV#",
+                                                    "fields": {
+                                                      "TEXT": "Файл по пути "
+                                                    }
+                                                  }
+                                                },
+                                                "ADD1": {
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "_4B`W9y3Ho]SXZ?Fnu[B",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                        "name": "path_to_file",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "ADD2": {
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "*z|~@~{;pPk)-Nc:PAx?",
+                                                    "fields": {
+                                                      "TEXT": " создан не будет, так как его перезапись запрещена."
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "ELSE": {
+                                  "block": {
+                                    "type": "add_to_dict",
+                                    "id": "sSuziHVRed*BlJiQggKc",
+                                    "inputs": {
+                                      "dict": {
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "cRN!K._6q.,#j-b-agy1",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                              "name": "execution_result",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "key": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "`TE8%5}yGA~-vC@Z-:j@",
+                                          "fields": {
+                                            "TEXT": "message"
+                                          }
+                                        }
+                                      },
+                                      "value": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "2cB(l_kqn`{g6y*IV];$",
+                                          "fields": {
+                                            "TEXT": "Файл не создан, так как он уже существует"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "write_log",
+                                        "id": "HlbDDf9h:.j8`=)?@Qg7",
+                                        "fields": {
+                                          "FIELDVALUE1": "warning"
+                                        },
+                                        "inputs": {
+                                          "VALUE1": {
+                                            "shadow": {
+                                              "type": "text",
+                                              "fields": {
+                                                "TEXT": ""
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "text_join",
+                                              "id": "Xf5x+MS{!d:ZWITjOTc;",
+                                              "extraState": {
+                                                "itemCount": 3
+                                              },
+                                              "inputs": {
+                                                "ADD0": {
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "MC=qHYI~LO;Vo[{xEXwo",
+                                                    "fields": {
+                                                      "TEXT": "Файл по пути "
+                                                    }
+                                                  }
+                                                },
+                                                "ADD1": {
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "+VRkB37hJYQsMSxfnVQc",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "po.B#n)KC`8KM+AZ%Vl8",
+                                                        "name": "path_to_file",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "ADD2": {
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "*$97+]r[6K99Tn+^N@1t",
+                                                    "fields": {
+                                                      "TEXT": " создан не будет, так как он уже существует."
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "add_to_dict",
+                            "id": "oQhztWfNObZA*y8iet91",
+                            "inputs": {
+                              "dict": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "e6}2:f`FZ|H9?~]:M[4Q",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                      "name": "execution_result",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              },
+                              "key": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "X^:z/S;-KZhOb^s0@Tue",
+                                  "fields": {
+                                    "TEXT": "status"
+                                  }
+                                }
+                              },
+                              "value": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "aA4N[YzRjpLnqqQ{5A5o",
+                                  "fields": {
+                                    "TEXT": "success"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "except": {
+            "block": {
+              "type": "group_block",
+              "id": "82@aFasMVXA6(yzlv|=d",
+              "fields": {
+                "FIELDVALUE": "Обработка ошибки"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "add_to_dict",
+                    "id": "%LhUp*cs-hQavtbej:|P",
+                    "inputs": {
+                      "dict": {
+                        "block": {
+                          "type": "variables_get",
+                          "id": "xpCpnAy?J!*eb_*$lo[D",
+                          "fields": {
+                            "VAR": {
+                              "id": ";UgE%tyG,[sxc:u;8/Z`",
+                              "name": "execution_result",
+                              "type": ""
+                            }
+                          }
+                        }
+                      },
+                      "key": {
+                        "block": {
+                          "type": "text",
+                          "id": "%PZWF:^zCr#0prXD9{20",
+                          "fields": {
+                            "TEXT": "message"
+                          }
+                        }
+                      },
+                      "value": {
+                        "block": {
+                          "type": "text",
+                          "id": "xd3+30@Mzgf*YlmLU;n8",
+                          "fields": {
+                            "TEXT": "Ошибка при создании файла"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "add_to_dict",
+                        "id": "Nw[HW.*SY,$O=)H`wUxy",
+                        "inputs": {
+                          "dict": {
+                            "block": {
+                              "type": "variables_get",
+                              "id": "Uj=Nw6s[e*lwyrlijfa+",
+                              "fields": {
+                                "VAR": {
+                                  "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                  "name": "execution_result",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          },
+                          "key": {
+                            "block": {
+                              "type": "text",
+                              "id": "ltUQ$TO[XvhBd~D*(i~d",
+                              "fields": {
+                                "TEXT": "status"
+                              }
+                            }
+                          },
+                          "value": {
+                            "block": {
+                              "type": "text",
+                              "id": "tQ:TRq(4RkxTlvS(w_SP",
+                              "fields": {
+                                "TEXT": "error"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "add_to_dict",
+                            "id": "3*OsU!{!Tez?9}.EZDdp",
+                            "inputs": {
+                              "dict": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "`KZ[`f!+J-D@jh+[Ovl=",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                      "name": "execution_result",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              },
+                              "key": {
+                                "block": {
+                                  "type": "text",
+                                  "id": "?}uh$+,[vabJIsfod)1D",
+                                  "fields": {
+                                    "TEXT": "error_description"
+                                  }
+                                }
+                              },
+                              "value": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "OKHHeVQl|oLA`q?VGf1=",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "[cmd(KS@+4hF_+[=@%!E",
+                                      "name": "error_description",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "write_log",
+                                "id": "L9O-sCbPaQ}46p3+zUKr",
+                                "fields": {
+                                  "FIELDVALUE1": "error"
+                                },
+                                "inputs": {
+                                  "VALUE1": {
+                                    "shadow": {
+                                      "type": "text",
+                                      "fields": {
+                                        "TEXT": ""
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "variables_get",
+                                      "id": "vG,2`B|(FHr?!oLvfSz?",
+                                      "fields": {
+                                        "VAR": {
+                                          "id": "[cmd(KS@+4hF_+[=@%!E",
+                                          "name": "error_description",
+                                          "type": ""
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "error_description": {
+            "block": {
+              "type": "variables_get",
+              "id": "7G2EV.h=0f]+BRPGTsO(",
+              "fields": {
+                "VAR": {
+                  "id": "[cmd(KS@+4hF_+[=@%!E",
+                  "name": "error_description",
+                  "type": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "RETURN": {
+      "block": {
+        "type": "variables_get",
+        "id": "[mXw.j|2_-xYX@PGhxzP",
+        "fields": {
+          "VAR": {
+            "id": ";UgE%tyG,[sxc:u;8/Z`",
+            "name": "execution_result",
+            "type": ""
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "type": "group_block",
+  "id": ",a0MjD5oHC8v1(|-a2V^",
+  "fields": {
+    "FIELDVALUE": "Работа с 1С-веб"
+  },
+  "inputs": {
+    "DO": {
+      "block": {
+        "type": "try_except",
+        "id": "3Lh3Bx:SPnQ7vtp]3eOd",
+        "inputs": {
+          "try": {
+            "block": {
+              "type": "group_block",
+              "id": "D6M()6M#l`i[W!5h)xmk",
+              "fields": {
+                "FIELDVALUE": "Инициализация исходных данных"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "Oe~@]Nv3i:akqTlL3,Tj",
+                    "fields": {
+                      "VAR": {
+                        "id": "npP;}zFjP_dfsPBGt1Lt",
+                        "name": "base_1c_url",
+                        "type": ""
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "text",
+                          "id": "Swb`,O8}0G#4u4l(.z7y",
+                          "fields": {
+                            "TEXT": "http://base_1c_url"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "variables_set",
+                        "id": "Ss7rV:xu`B`q1]qF$tw#",
+                        "fields": {
+                          "VAR": {
+                            "id": "slTQ)UQz5B~Qo],]K=H]",
+                            "name": "base_1c_login",
+                            "type": ""
+                          }
+                        },
+                        "inputs": {
+                          "VALUE": {
+                            "block": {
+                              "type": "text",
+                              "id": "L{-;X-q~r|@w,$]i3x)s",
+                              "fields": {
+                                "TEXT": "user"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "variables_set",
+                            "id": "q16]*Mt2gp@QKpQ}!`N7",
+                            "fields": {
+                              "VAR": {
+                                "id": "3%1R:SHUI!k,#^9y~+~u",
+                                "name": "base_1c_password",
+                                "type": ""
+                              }
+                            },
+                            "inputs": {
+                              "VALUE": {
+                                "block": {
+                                  "type": "text",
+                                  "id": ":d/z:=|T(`@[@oIo8wwZ",
+                                  "fields": {
+                                    "TEXT": "password"
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "variables_set",
+                                "id": "6V0GAAK7%Vn8V,XTer.-",
+                                "fields": {
+                                  "VAR": {
+                                    "id": "29C5mGE[XKzD01*S/LjA",
+                                    "name": "base_1c_load_timeout",
+                                    "type": ""
+                                  }
+                                },
+                                "inputs": {
+                                  "VALUE": {
+                                    "block": {
+                                      "type": "math_number",
+                                      "id": "{{so{38~$_NMXC]h1AXg",
+                                      "fields": {
+                                        "NUM": 120
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "variables_set",
+                  "id": "$GL8_Z;5*y+ko@;5j}jk",
+                  "icons": {
+                    "comment": {
+                      "text": "Присваивает переменной значение вставки",
+                      "pinned": false,
+                      "height": 74,
+                      "width": 211
+                    }
+                  },
+                  "fields": {
+                    "VAR": {
+                      "id": "OiSetxeI5M;(|k%N*y`n",
+                      "name": "web_actions",
+                      "type": ""
+                    }
+                  },
+                  "inputs": {
+                    "VALUE": {
+                      "block": {
+                        "type": "web_open_browser_3",
+                        "id": "gQ{X[xb{Ko9)W!avfEA^",
+                        "extraState": "<mutation browser=\"google\" install_option=\"online\" interaction_type=\"pydoll\"></mutation>",
+                        "fields": {
+                          "BROWSER_INTERACTION_TYPE": "pydoll",
+                          "BROWSER_TYPE": "google",
+                          "CUSTOM_USER_AGENT": true,
+                          "HEADLESS": false,
+                          "CLOSE_BROWSER": false
+                        },
+                        "inputs": {
+                          "PROFILE": {
+                            "block": {
+                              "type": "logic_null",
+                              "id": "{f`E@HJY(SHeBkkiF9^1"
+                            }
+                          },
+                          "EXTENSIONS": {
+                            "block": {
+                              "type": "logic_null",
+                              "id": "F+dg[X)j?9oMa]A{Nk_m"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "web_open_tab",
+                      "id": ",YsJ|{G!LFO$#Dwu7|sv",
+                      "fields": {
+                        "new_tab": false,
+                        "browser_instance": {
+                          "id": "OiSetxeI5M;(|k%N*y`n",
+                          "name": "web_actions",
+                          "type": ""
+                        }
+                      },
+                      "inputs": {
+                        "VALUE": {
+                          "shadow": {
+                            "type": "text",
+                            "fields": {
+                              "TEXT": ""
+                            }
+                          },
+                          "block": {
+                            "type": "variables_get",
+                            "id": "ooCi|5j+#bYRE^33(.e,",
+                            "fields": {
+                              "VAR": {
+                                "id": "npP;}zFjP_dfsPBGt1Lt",
+                                "name": "base_1c_url",
+                                "type": ""
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "web_authorization_1c_2",
+                          "id": "MEC7B,iB0rXKb7!^8GyO",
+                          "fields": {
+                            "browser_instance": {
+                              "id": "OiSetxeI5M;(|k%N*y`n",
+                              "name": "web_actions",
+                              "type": ""
+                            }
+                          },
+                          "inputs": {
+                            "login": {
+                              "shadow": {
+                                "type": "text",
+                                "fields": {
+                                  "TEXT": ""
+                                }
+                              },
+                              "block": {
+                                "type": "variables_get",
+                                "id": "w)VWcATPJyS@g9I+:{FN",
+                                "fields": {
+                                  "VAR": {
+                                    "id": "slTQ)UQz5B~Qo],]K=H]",
+                                    "name": "base_1c_login",
+                                    "type": ""
+                                  }
+                                }
+                              }
+                            },
+                            "password": {
+                              "shadow": {
+                                "type": "text",
+                                "fields": {
+                                  "TEXT": ""
+                                }
+                              },
+                              "block": {
+                                "type": "variables_get",
+                                "id": "Z^rPZ9%=(gA-nW}l#q|`",
+                                "fields": {
+                                  "VAR": {
+                                    "id": "3%1R:SHUI!k,#^9y~+~u",
+                                    "name": "base_1c_password",
+                                    "type": ""
+                                  }
+                                }
+                              }
+                            },
+                            "timeout": {
+                              "shadow": {
+                                "type": "math_number",
+                                "fields": {
+                                  "NUM": 120
+                                }
+                              },
+                              "block": {
+                                "type": "variables_get",
+                                "id": "7N17.v9ONzGpjEck{p(R",
+                                "fields": {
+                                  "VAR": {
+                                    "id": "29C5mGE[XKzD01*S/LjA",
+                                    "name": "base_1c_load_timeout",
+                                    "type": ""
+                                  }
+                                }
+                              }
+                            },
+                            "page_numb": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "yS,%[G%RJj^t+a]Z-Lm~",
+                                "fields": {
+                                  "NUM": 0
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "write_log",
+                              "id": "{:jbLD[(,CzNG7u)_vH{",
+                              "fields": {
+                                "FIELDVALUE1": "info"
+                              },
+                              "inputs": {
+                                "VALUE1": {
+                                  "shadow": {
+                                    "type": "text",
+                                    "fields": {
+                                      "TEXT": ""
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "text_join",
+                                    "id": "|}j}JWk7d`0(S]C4ED1v",
+                                    "extraState": {
+                                      "itemCount": 4
+                                    },
+                                    "inputs": {
+                                      "ADD0": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "!WPN]XQilV_5zhz@vIGf",
+                                          "fields": {
+                                            "TEXT": "Успешная авторизация пользователя "
+                                          }
+                                        }
+                                      },
+                                      "ADD1": {
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "Q~hNm;bZ@!%:jI{X3=%0",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "slTQ)UQz5B~Qo],]K=H]",
+                                              "name": "base_1c_login",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "ADD2": {
+                                        "block": {
+                                          "type": "text",
+                                          "id": "?9wHBay-:dQ]G.m9T3.1",
+                                          "fields": {
+                                            "TEXT": " в базе "
+                                          }
+                                        }
+                                      },
+                                      "ADD3": {
+                                        "block": {
+                                          "type": "variables_get",
+                                          "id": "{+Kn5gjK26Tuw#$6?(ww",
+                                          "fields": {
+                                            "VAR": {
+                                              "id": "npP;}zFjP_dfsPBGt1Lt",
+                                              "name": "base_1c_url",
+                                              "type": ""
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "group_block",
+                                  "id": "+)6F[O(Z+!j.GK/q!-?L",
+                                  "fields": {
+                                    "FIELDVALUE": "Взаимодействие с 1С-веб"
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "web_end_sessiom_1c_2",
+                                      "id": "deKC9QZfAt!o24yPLEr;",
+                                      "fields": {
+                                        "browser_instance": {
+                                          "id": "OiSetxeI5M;(|k%N*y`n",
+                                          "name": "web_actions",
+                                          "type": ""
+                                        }
+                                      },
+                                      "inputs": {
+                                        "page_numb": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "id": "Mi%3Ar^qvrI:$!E6K{UT",
+                                            "fields": {
+                                              "NUM": 0
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "write_log",
+                                          "id": "z^xJ{vUVt%q,Wd2}hFU|",
+                                          "fields": {
+                                            "FIELDVALUE1": "info"
+                                          },
+                                          "inputs": {
+                                            "VALUE1": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "text_join",
+                                                "id": "cOBjnRm/KSgWn0+ENMJ^",
+                                                "extraState": {
+                                                  "itemCount": 4
+                                                },
+                                                "inputs": {
+                                                  "ADD0": {
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "?F.wA)%IHontUpECm?o7",
+                                                      "fields": {
+                                                        "TEXT": "Успешное завершение сеанса пользователя "
+                                                      }
+                                                    }
+                                                  },
+                                                  "ADD1": {
+                                                    "block": {
+                                                      "type": "variables_get",
+                                                      "id": "gBx]Dw`Hmdz[KHt.2]i7",
+                                                      "fields": {
+                                                        "VAR": {
+                                                          "id": "slTQ)UQz5B~Qo],]K=H]",
+                                                          "name": "base_1c_login",
+                                                          "type": ""
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "ADD2": {
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "i.tcf{urHSgIXT:-UENG",
+                                                      "fields": {
+                                                        "TEXT": " в базе "
+                                                      }
+                                                    }
+                                                  },
+                                                  "ADD3": {
+                                                    "block": {
+                                                      "type": "variables_get",
+                                                      "id": "xPcp6e(=T;+)THR7^Pgg",
+                                                      "fields": {
+                                                        "VAR": {
+                                                          "id": "npP;}zFjP_dfsPBGt1Lt",
+                                                          "name": "base_1c_url",
+                                                          "type": ""
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "next": {
+                                            "block": {
+                                              "type": "web_close_browser_2",
+                                              "id": "mPsvU!]b~S5yAT5U%QB/",
+                                              "fields": {
+                                                "browser_instance": {
+                                                  "id": "OiSetxeI5M;(|k%N*y`n",
+                                                  "name": "web_actions",
+                                                  "type": ""
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "except": {
+            "block": {
+              "type": "write_log",
+              "id": "C5*FdUmz2%3SWi^aG(w/",
+              "fields": {
+                "FIELDVALUE1": "error"
+              },
+              "inputs": {
+                "VALUE1": {
+                  "shadow": {
+                    "type": "text",
+                    "fields": {
+                      "TEXT": ""
+                    }
+                  },
+                  "block": {
+                    "type": "variables_get",
+                    "id": "^Lx@Zoz*K[jnV[HFlU0a",
+                    "fields": {
+                      "VAR": {
+                        "id": "[cmd(KS@+4hF_+[=@%!E",
+                        "name": "error_description",
+                        "type": ""
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "call_raise",
+                  "id": "ttJ2XU48`NKh!AX{+0PD",
+                  "inputs": {
+                    "VALUE": {
+                      "shadow": {
+                        "type": "text",
+                        "fields": {
+                          "TEXT": ""
+                        }
+                      },
+                      "block": {
+                        "type": "variables_get",
+                        "id": "V~uATcJ`E.=$s:5xWc,E",
+                        "fields": {
+                          "VAR": {
+                            "id": "[cmd(KS@+4hF_+[=@%!E",
+                            "name": "error_description",
+                            "type": ""
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "error_description": {
+            "block": {
+              "type": "variables_get",
+              "id": "D-*T2lm$Y),7trq*nff2",
+              "fields": {
+                "VAR": {
+                  "id": "[cmd(KS@+4hF_+[=@%!E",
+                  "name": "error_description",
+                  "type": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

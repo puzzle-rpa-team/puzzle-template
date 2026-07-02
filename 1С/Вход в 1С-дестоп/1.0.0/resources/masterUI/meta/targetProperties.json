@@ -1,0 +1,19 @@
+{
+  "6048901c-e2b8-49e6-8d23-7365e2b0f63d": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Запуск 1С:Предприятия\"}]",
+  "dde1d2c6-1a53-471c-9634-e8389a147b2a": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Запуск 1С:Предприятия\"},{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Поиск\"},{\"ControlTypeName\":\"RadioButtonControl\",\"SubName\":\"С начала\"}]",
+  "f0f46d9b-5393-47a0-a6fc-26512ca2b280": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Запуск 1С:Предприятия\"},{\"ControlTypeName\":\"ListControl\"},{\"ControlTypeName\":\"ListItemControl\",\"Name\":\"{baseName}\"}]",
+  "b6e7c398-237f-48e2-b275-a7714413e975": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Доступ к информационной базе\"},{\"ControlTypeName\":\"WindowControl\"},{\"ControlTypeName\":\"ComboBoxControl\"}]",
+  "a29d7e78-9359-4a84-a2a6-3817cce2bab5": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Доступ к информационной базе\"},{\"ControlTypeName\":\"WindowControl\"},{\"ControlTypeName\":\"EditControl\"}]",
+  "fc4fd3f7-6a0c-4340-92b1-70745a3644f1": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"Доступ к информационной базе\"},{\"ControlTypeName\":\"WindowControl\"},{\"ControlTypeName\":\"ButtonControl\",\"Name\":\"Войти\"}]",
+  "3fc931aa-9bd8-449c-a572-bbc843218b4a": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"ComboBoxControl\",\"foundIndex\":1}]",
+  "07277c59-e062-47cf-8216-4e17e113464b": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"EditControl\",\"foundIndex\":1}]",
+  "b45a6a3b-826f-47d2-988f-2abc8317e9b7": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"CheckBoxControl\",\"Name\":\"Запомнить\"}]",
+  "a1ac754b-9df6-45d1-8f0d-afbcd237eece": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"ButtonControl\",\"Name\":\"Войти\"}]",
+  "c70d054a-d3dc-4828-9dc7-c4e727cdfd4f": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие. Доступ к веб-серверу\"},{\"ControlTypeName\":\"ComboBoxControl\"}]",
+  "a3767380-12f5-4ed1-870b-b9c23b9dd9a6": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие. Доступ к веб-серверу\",\"ClassName\":\"V8TopLevelFrameSDIsec\"},{\"ControlTypeName\":\"EditControl\"}]",
+  "b710ecb7-43e9-4a04-b431-3013493a49b6": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие. Доступ к веб-серверу\"},{\"ControlTypeName\":\"ButtonControl\",\"Name\":\"Войти\"}]",
+  "f383d582-8df0-41ea-9c74-eccbffe6db82": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"EditControl\",\"foundIndex\":1}]",
+  "c27ce0a0-2365-40cd-8280-9aacf9fbced0": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"EditControl\",\"foundIndex\":2}]",
+  "76ac0f37-927a-449f-bbdc-006385b64238": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"1С:Предприятие\"},{\"ControlTypeName\":\"ButtonControl\",\"Name\":\"Войти\"}]",
+  "bc98fed6-3f01-4d53-8e43-ab8ba288306c": "[{\"ControlTypeName\":\"WindowControl\",\"Name\":\"{base_1C}\"},{\"ControlTypeName\":\"PaneControl\"},{\"ControlTypeName\":\"ToolBarControl\"},{\"ControlTypeName\":\"PaneControl\"},{\"ControlTypeName\":\"EditControl\"}]"
+}

@@ -1,0 +1,2034 @@
+{
+  "type": "procedures_defreturn",
+  "id": "[QA!iYX.ja9vEPuFe=@:",
+  "extraState": {
+    "procedureId": "SAEvsG!q7CLXEzjGTQ$R",
+    "fullSerialization": true,
+    "params": [
+      {
+        "name": "web_actions",
+        "id": "OiSetxeI5M;(|k%N*y`n",
+        "paramId": "52N]_@;n+c!JU#@+^aB*"
+      },
+      {
+        "name": "tab_number",
+        "id": "-%kj.rFUYAGvEX1S$2;K",
+        "paramId": "Q_-H54)MUrRde?_E:)*k"
+      },
+      {
+        "name": "file_name",
+        "id": "gP9C@(9IwN~L|HwBC~PU",
+        "paramId": "^=?SPs(m,|605Lqk0ZFj"
+      }
+    ]
+  },
+  "icons": {
+    "comment": {
+      "text": "Опишите эту функцию…",
+      "pinned": false,
+      "height": 80,
+      "width": 160
+    }
+  },
+  "fields": {
+    "NAME": "save_excel_from_1c_web"
+  },
+  "inputs": {
+    "STACK": {
+      "block": {
+        "type": "try_except",
+        "id": "jF@ZUa|K}Dt0NXd_.mNg",
+        "inputs": {
+          "try": {
+            "block": {
+              "type": "group_block",
+              "id": "B2]1-a3?#POEu%PZJs}b",
+              "fields": {
+                "FIELDVALUE": "Инициализация результата выполнения функции"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "TZi8i:uF-ZW;QAr4(F]B",
+                    "fields": {
+                      "VAR": {
+                        "id": ";UgE%tyG,[sxc:u;8/Z`",
+                        "name": "execution_result",
+                        "type": ""
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "object",
+                          "id": "m)/qNcN%dQA{A8`obTji",
+                          "inputs": {
+                            "MEMBERS": {
+                              "block": {
+                                "type": "member",
+                                "id": ")T^P6~:2Xz;K0{DaHRpT",
+                                "fields": {
+                                  "MEMBER_NAME": "status"
+                                },
+                                "inputs": {
+                                  "MEMBER_VALUE": {
+                                    "block": {
+                                      "type": "text",
+                                      "id": "gSvpu`Y/=eH3XmI3Pw6K",
+                                      "fields": {
+                                        "TEXT": "error"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "member",
+                                    "id": "{f{(.d^u#r~pzf9kAsc2",
+                                    "fields": {
+                                      "MEMBER_NAME": "message"
+                                    },
+                                    "inputs": {
+                                      "MEMBER_VALUE": {
+                                        "block": {
+                                          "type": "text_join",
+                                          "id": "yX,jl3?+PI88D6:*y|RE",
+                                          "extraState": {
+                                            "itemCount": 0
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "member",
+                                        "id": "*E-@s4P7#;WmNb7X1GB:",
+                                        "fields": {
+                                          "MEMBER_NAME": "data"
+                                        },
+                                        "inputs": {
+                                          "MEMBER_VALUE": {
+                                            "block": {
+                                              "type": "object",
+                                              "id": "L*`mv`V-Dbx*4wkYf*39",
+                                              "inputs": {
+                                                "MEMBERS": {
+                                                  "block": {
+                                                    "type": "member",
+                                                    "id": "F6[B@T3g)HV.XtMqXgF.",
+                                                    "fields": {
+                                                      "MEMBER_NAME": "file_name"
+                                                    },
+                                                    "inputs": {
+                                                      "MEMBER_VALUE": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": "4~f1#CjElg^%rNbPF{#^",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "gP9C@(9IwN~L|HwBC~PU",
+                                                              "name": "file_name",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "member",
+                                            "id": "[MOzGOI{0`S2uVX*DFHq",
+                                            "fields": {
+                                              "MEMBER_NAME": "error_description"
+                                            },
+                                            "inputs": {
+                                              "MEMBER_VALUE": {
+                                                "block": {
+                                                  "type": "text_join",
+                                                  "id": "]72BvW#?gK;GY(X;Ht7L",
+                                                  "extraState": {
+                                                    "itemCount": 0
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "group_block",
+                  "id": "3`?C*NA$83/N4QD{SJyn",
+                  "fields": {
+                    "FIELDVALUE": "Инициализация переменных"
+                  },
+                  "inputs": {
+                    "DO": {
+                      "block": {
+                        "type": "variables_set",
+                        "id": "ldqOpZ}^8%QUhKo_/~K3",
+                        "fields": {
+                          "VAR": {
+                            "id": "{_{s#4z^3T;5XmQcjSf}",
+                            "name": "xpath_1c",
+                            "type": ""
+                          }
+                        },
+                        "inputs": {
+                          "VALUE": {
+                            "block": {
+                              "type": "object",
+                              "id": "Y4J~JGvT~~L9[-;uy2*Z",
+                              "inputs": {
+                                "MEMBERS": {
+                                  "block": {
+                                    "type": "member",
+                                    "id": "kmXnj7fLHjIV[:#J/hEC",
+                                    "fields": {
+                                      "MEMBER_NAME": "save_button"
+                                    },
+                                    "inputs": {
+                                      "MEMBER_VALUE": {
+                                        "block": {
+                                          "type": "f_string",
+                                          "id": "~$JT[4/KXi7x}XDZ8Z7H",
+                                          "extraState": {},
+                                          "fields": {
+                                            "TEXT": "//span[@title=\"Сохранить (Ctrl+S)\"]"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "member",
+                                        "id": "gC!)8Ht9=)vwg(+^]d1b",
+                                        "fields": {
+                                          "MEMBER_NAME": "select_extension_button"
+                                        },
+                                        "inputs": {
+                                          "MEMBER_VALUE": {
+                                            "block": {
+                                              "type": "f_string",
+                                              "id": "7`[8v^f2^:t!DF9_NvY^",
+                                              "extraState": {},
+                                              "fields": {
+                                                "TEXT": "//div[@data-title=\"Сохранить\"]//ancestor::div[@class=\"fullSize IWeb\"]//span[@title=\"Выбрать из списка\"]"
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "member",
+                                            "id": "_wTsqIVjwM!E+.*l?4{#",
+                                            "fields": {
+                                              "MEMBER_NAME": "xlsx_item"
+                                            },
+                                            "inputs": {
+                                              "MEMBER_VALUE": {
+                                                "block": {
+                                                  "type": "f_string",
+                                                  "id": "ASOTaVN!HW1S+]fT:s6~",
+                                                  "extraState": {},
+                                                  "fields": {
+                                                    "TEXT": "//div[text() = 'Лист Excel2007-... (*.xlsx)']"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "member",
+                                                "id": "CWmh;N%Qyp=XWyqv;w1B",
+                                                "fields": {
+                                                  "MEMBER_NAME": "filename_input"
+                                                },
+                                                "inputs": {
+                                                  "MEMBER_VALUE": {
+                                                    "block": {
+                                                      "type": "f_string",
+                                                      "id": "?HPuN{_idNJyeOUz9XJ*",
+                                                      "extraState": {},
+                                                      "fields": {
+                                                        "TEXT": "//input[contains(@id, 'FileName')]"
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "member",
+                                                    "id": "8EPcj9uc{kh5Nw43IsZa",
+                                                    "fields": {
+                                                      "MEMBER_NAME": "ok_button"
+                                                    },
+                                                    "inputs": {
+                                                      "MEMBER_VALUE": {
+                                                        "block": {
+                                                          "type": "f_string",
+                                                          "id": "w+(QKW@EV?$OYuJg}mK3",
+                                                          "extraState": {},
+                                                          "fields": {
+                                                            "TEXT": "//span[@class=\"pressBox\" and text() = \"OK\"]"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "variables_set",
+                            "id": "@pic@ntGUzGq%aKQCw/k",
+                            "fields": {
+                              "VAR": {
+                                "id": "^~m^O=*qmTWYNPGp;cRx",
+                                "name": "timeout",
+                                "type": ""
+                              }
+                            },
+                            "inputs": {
+                              "VALUE": {
+                                "block": {
+                                  "type": "math_number",
+                                  "id": "BZz.HXa:8mrPC$2FIBK{",
+                                  "fields": {
+                                    "NUM": 30
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "group_block",
+                      "id": "{sZFn!Zj~OVCvJ*.sckX",
+                      "fields": {
+                        "FIELDVALUE": "Основная логика функции"
+                      },
+                      "inputs": {
+                        "DO": {
+                          "block": {
+                            "type": "controls_if",
+                            "id": "ToP1Mcq?Ztg:#15CS[5W",
+                            "extraState": {
+                              "hasElse": true
+                            },
+                            "inputs": {
+                              "IF0": {
+                                "block": {
+                                  "type": "web_wait_for_element",
+                                  "id": "eP.ejR{LO5X8Nk,wf|4k",
+                                  "fields": {
+                                    "el_type": "XPATH",
+                                    "browser_instance": {
+                                      "id": "OiSetxeI5M;(|k%N*y`n",
+                                      "name": "web_actions",
+                                      "type": ""
+                                    }
+                                  },
+                                  "inputs": {
+                                    "xpath": {
+                                      "shadow": {
+                                        "type": "f_string",
+                                        "extraState": {},
+                                        "fields": {
+                                          "TEXT": ""
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "get_dict_value",
+                                        "id": "=C5xP@;}vKr.C{V0fBS)",
+                                        "inputs": {
+                                          "VALUE1": {
+                                            "block": {
+                                              "type": "variables_get",
+                                              "id": "^6w:Nx?=gCKM}6*05~0]",
+                                              "fields": {
+                                                "VAR": {
+                                                  "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                  "name": "xpath_1c",
+                                                  "type": ""
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "VALUE2": {
+                                            "shadow": {
+                                              "type": "text",
+                                              "fields": {
+                                                "TEXT": ""
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "text",
+                                              "id": "C;OG!(dsZ-SfZ]_Vs8aE",
+                                              "fields": {
+                                                "TEXT": "save_button"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "timeout": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "fields": {
+                                          "NUM": 10
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "variables_get",
+                                        "id": "X,2~*]DWX?d$:yO+1Ksd",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": "^~m^O=*qmTWYNPGp;cRx",
+                                            "name": "timeout",
+                                            "type": ""
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "page_numb": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "variables_get",
+                                        "id": "B$9)?9Xpwv2gJOri^u$a",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": "-%kj.rFUYAGvEX1S$2;K",
+                                            "name": "tab_number",
+                                            "type": ""
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "DO0": {
+                                "block": {
+                                  "type": "web_click_element_2",
+                                  "id": "biifFMU]:R8-OQE}Ve_q",
+                                  "fields": {
+                                    "el_type": "XPATH",
+                                    "FIELDVALUE0": false,
+                                    "FIELDVALUE1": false,
+                                    "browser_instance": {
+                                      "id": "OiSetxeI5M;(|k%N*y`n",
+                                      "name": "web_actions",
+                                      "type": ""
+                                    }
+                                  },
+                                  "inputs": {
+                                    "xpath": {
+                                      "shadow": {
+                                        "type": "f_string",
+                                        "extraState": {},
+                                        "fields": {
+                                          "TEXT": ""
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "get_dict_value",
+                                        "id": "r{q8kHdal*p.^vCRE*$B",
+                                        "inputs": {
+                                          "VALUE1": {
+                                            "block": {
+                                              "type": "variables_get",
+                                              "id": "m:?3oUQh{kE{$WFYM]G4",
+                                              "fields": {
+                                                "VAR": {
+                                                  "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                  "name": "xpath_1c",
+                                                  "type": ""
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "VALUE2": {
+                                            "shadow": {
+                                              "type": "text",
+                                              "fields": {
+                                                "TEXT": ""
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "text",
+                                              "id": ".~Djg+,myz^k3(p}p;~~",
+                                              "fields": {
+                                                "TEXT": "save_button"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "page_numb": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "variables_get",
+                                        "id": "oPd_!KA+~o4MUh!*RwC5",
+                                        "fields": {
+                                          "VAR": {
+                                            "id": "-%kj.rFUYAGvEX1S$2;K",
+                                            "name": "tab_number",
+                                            "type": ""
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "ELSE": {
+                                "block": {
+                                  "type": "call_raise",
+                                  "id": "wHWgbX[P$(YxDdND|ZwN",
+                                  "inputs": {
+                                    "VALUE": {
+                                      "shadow": {
+                                        "type": "text",
+                                        "fields": {
+                                          "TEXT": ""
+                                        }
+                                      },
+                                      "block": {
+                                        "type": "text",
+                                        "id": "*+(r10a4V-!/-IoLrcUC",
+                                        "fields": {
+                                          "TEXT": "Не прогрузилась кнопка \"Сохранить (Ctrl+S)\""
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "controls_if",
+                                "id": "d$#|V`-__sO!bRd0@Xo6",
+                                "extraState": {
+                                  "hasElse": true
+                                },
+                                "inputs": {
+                                  "IF0": {
+                                    "block": {
+                                      "type": "web_wait_for_element",
+                                      "id": "{kZx`=ynbWAlDl1:v~HX",
+                                      "fields": {
+                                        "el_type": "XPATH",
+                                        "browser_instance": {
+                                          "id": "OiSetxeI5M;(|k%N*y`n",
+                                          "name": "web_actions",
+                                          "type": ""
+                                        }
+                                      },
+                                      "inputs": {
+                                        "xpath": {
+                                          "shadow": {
+                                            "type": "f_string",
+                                            "extraState": {},
+                                            "fields": {
+                                              "TEXT": ""
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "get_dict_value",
+                                            "id": "n%*;()|{Q,C8~.Qw;;RL",
+                                            "inputs": {
+                                              "VALUE1": {
+                                                "block": {
+                                                  "type": "variables_get",
+                                                  "id": "SM*0n/cId])Y_$8rvKjH",
+                                                  "fields": {
+                                                    "VAR": {
+                                                      "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                      "name": "xpath_1c",
+                                                      "type": ""
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "VALUE2": {
+                                                "shadow": {
+                                                  "type": "text",
+                                                  "fields": {
+                                                    "TEXT": ""
+                                                  }
+                                                },
+                                                "block": {
+                                                  "type": "text",
+                                                  "id": "d+mu(-pS:FiIjv=Iv9tF",
+                                                  "fields": {
+                                                    "TEXT": "select_extension_button"
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "timeout": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "fields": {
+                                              "NUM": 10
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "variables_get",
+                                            "id": "7(dG/CEgct[C?ZL4$zK,",
+                                            "fields": {
+                                              "VAR": {
+                                                "id": "^~m^O=*qmTWYNPGp;cRx",
+                                                "name": "timeout",
+                                                "type": ""
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "page_numb": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "fields": {
+                                              "NUM": 0
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "variables_get",
+                                            "id": "-Qn[Y-0BJyK5iFw{56~$",
+                                            "fields": {
+                                              "VAR": {
+                                                "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                "name": "tab_number",
+                                                "type": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "DO0": {
+                                    "block": {
+                                      "type": "web_click_element_2",
+                                      "id": "j%y00[e1#X3bQwUo{|s3",
+                                      "fields": {
+                                        "el_type": "XPATH",
+                                        "FIELDVALUE0": false,
+                                        "FIELDVALUE1": false,
+                                        "browser_instance": {
+                                          "id": "OiSetxeI5M;(|k%N*y`n",
+                                          "name": "web_actions",
+                                          "type": ""
+                                        }
+                                      },
+                                      "inputs": {
+                                        "xpath": {
+                                          "shadow": {
+                                            "type": "f_string",
+                                            "extraState": {},
+                                            "fields": {
+                                              "TEXT": ""
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "get_dict_value",
+                                            "id": "`m8?1C!^TO)RgZ~RT~cr",
+                                            "inputs": {
+                                              "VALUE1": {
+                                                "block": {
+                                                  "type": "variables_get",
+                                                  "id": "TSte]3w70;3L#Vv5+;rW",
+                                                  "fields": {
+                                                    "VAR": {
+                                                      "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                      "name": "xpath_1c",
+                                                      "type": ""
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "VALUE2": {
+                                                "shadow": {
+                                                  "type": "text",
+                                                  "fields": {
+                                                    "TEXT": ""
+                                                  }
+                                                },
+                                                "block": {
+                                                  "type": "text",
+                                                  "id": "*F|-,8KE)*X*l+Id-lc/",
+                                                  "fields": {
+                                                    "TEXT": "select_extension_button"
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "page_numb": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "fields": {
+                                              "NUM": 0
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "variables_get",
+                                            "id": "jop1-q#[qToC8e?EaJcb",
+                                            "fields": {
+                                              "VAR": {
+                                                "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                "name": "tab_number",
+                                                "type": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "control_delay_2",
+                                          "id": "e`bFuPHLZ*8#80(D)7B+",
+                                          "inputs": {
+                                            "VALUE1": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "fields": {
+                                                  "NUM": 1
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "math_number",
+                                                "id": "^CRNZbIN@uV*IVQR1E14",
+                                                "fields": {
+                                                  "NUM": 2
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "next": {
+                                            "block": {
+                                              "type": "web_click_element_2",
+                                              "id": "Cc/M@8@8OU?MrH#PDw[,",
+                                              "fields": {
+                                                "el_type": "XPATH",
+                                                "FIELDVALUE0": false,
+                                                "FIELDVALUE1": false,
+                                                "browser_instance": {
+                                                  "id": "OiSetxeI5M;(|k%N*y`n",
+                                                  "name": "web_actions",
+                                                  "type": ""
+                                                }
+                                              },
+                                              "inputs": {
+                                                "xpath": {
+                                                  "shadow": {
+                                                    "type": "f_string",
+                                                    "extraState": {},
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "get_dict_value",
+                                                    "id": "84e6GN}Z{H.O0}_fuy:3",
+                                                    "inputs": {
+                                                      "VALUE1": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": "%qVlihNx=cgK9$2Aga!;",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                              "name": "xpath_1c",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "VALUE2": {
+                                                        "shadow": {
+                                                          "type": "text",
+                                                          "fields": {
+                                                            "TEXT": ""
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "text",
+                                                          "id": "t,%We.4X(#sFYs,(7sz]",
+                                                          "fields": {
+                                                            "TEXT": "xlsx_item"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "page_numb": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "fields": {
+                                                      "NUM": 0
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "~W0S^FsU*6)z+0kQ~{^s",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                        "name": "tab_number",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "ELSE": {
+                                    "block": {
+                                      "type": "call_raise",
+                                      "id": "`TXw3B?~Kx|#_vS)G_!/",
+                                      "inputs": {
+                                        "VALUE": {
+                                          "shadow": {
+                                            "type": "text",
+                                            "fields": {
+                                              "TEXT": ""
+                                            }
+                                          },
+                                          "block": {
+                                            "type": "text",
+                                            "id": "DTkcR%RLmU]ba~So0,kH",
+                                            "fields": {
+                                              "TEXT": "Не прогрузилась кнопка \"Выбрать из списка\""
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "controls_if",
+                                    "id": "hXeaLaOo}W#{Lw0_MCH{",
+                                    "extraState": {
+                                      "hasElse": true
+                                    },
+                                    "inputs": {
+                                      "IF0": {
+                                        "block": {
+                                          "type": "web_wait_for_element",
+                                          "id": "?%ki+~c2{zZc!#e9!fky",
+                                          "fields": {
+                                            "el_type": "XPATH",
+                                            "browser_instance": {
+                                              "id": "OiSetxeI5M;(|k%N*y`n",
+                                              "name": "web_actions",
+                                              "type": ""
+                                            }
+                                          },
+                                          "inputs": {
+                                            "xpath": {
+                                              "shadow": {
+                                                "type": "f_string",
+                                                "extraState": {},
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "get_dict_value",
+                                                "id": "|rS:m$IG;!(unH%K]OT8",
+                                                "inputs": {
+                                                  "VALUE1": {
+                                                    "block": {
+                                                      "type": "variables_get",
+                                                      "id": "[k99y;Og,}jC1dh@CZ@*",
+                                                      "fields": {
+                                                        "VAR": {
+                                                          "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                          "name": "xpath_1c",
+                                                          "type": ""
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "VALUE2": {
+                                                    "shadow": {
+                                                      "type": "text",
+                                                      "fields": {
+                                                        "TEXT": ""
+                                                      }
+                                                    },
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "5%j.)Pe;MRdZIZSMZN88",
+                                                      "fields": {
+                                                        "TEXT": "filename_input"
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "timeout": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "fields": {
+                                                  "NUM": 10
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "variables_get",
+                                                "id": "N)cJUsW[0%6Fq20L[|gQ",
+                                                "fields": {
+                                                  "VAR": {
+                                                    "id": "^~m^O=*qmTWYNPGp;cRx",
+                                                    "name": "timeout",
+                                                    "type": ""
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "page_numb": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "fields": {
+                                                  "NUM": 0
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "variables_get",
+                                                "id": "GDK.vjvMp-8[MN}?tI+w",
+                                                "fields": {
+                                                  "VAR": {
+                                                    "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                    "name": "tab_number",
+                                                    "type": ""
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "DO0": {
+                                        "block": {
+                                          "type": "web_click_element_2",
+                                          "id": "`VbvQ[%MgZ*k0u]V%w2K",
+                                          "fields": {
+                                            "el_type": "XPATH",
+                                            "FIELDVALUE0": false,
+                                            "FIELDVALUE1": false,
+                                            "browser_instance": {
+                                              "id": "OiSetxeI5M;(|k%N*y`n",
+                                              "name": "web_actions",
+                                              "type": ""
+                                            }
+                                          },
+                                          "inputs": {
+                                            "xpath": {
+                                              "shadow": {
+                                                "type": "f_string",
+                                                "extraState": {},
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "get_dict_value",
+                                                "id": "|{=]|0=ARLkM-vgnP%}T",
+                                                "inputs": {
+                                                  "VALUE1": {
+                                                    "block": {
+                                                      "type": "variables_get",
+                                                      "id": "Kln^7KKqLJC~A62=6CrE",
+                                                      "fields": {
+                                                        "VAR": {
+                                                          "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                          "name": "xpath_1c",
+                                                          "type": ""
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "VALUE2": {
+                                                    "shadow": {
+                                                      "type": "text",
+                                                      "fields": {
+                                                        "TEXT": ""
+                                                      }
+                                                    },
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "noUaJ5bu9A|(ctVgY^_c",
+                                                      "fields": {
+                                                        "TEXT": "filename_input"
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "page_numb": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "fields": {
+                                                  "NUM": 0
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "variables_get",
+                                                "id": "JH[6:#ql%jq6c^[UvO+N",
+                                                "fields": {
+                                                  "VAR": {
+                                                    "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                    "name": "tab_number",
+                                                    "type": ""
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "next": {
+                                            "block": {
+                                              "type": "control_delay_2",
+                                              "id": "p[^_rE?)=22KCL;$4TmN",
+                                              "inputs": {
+                                                "VALUE1": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "id": "AtB^=p~8Uns;_uZlA5L]",
+                                                    "fields": {
+                                                      "NUM": 1
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "next": {
+                                                "block": {
+                                                  "type": "web_hot_keys_4",
+                                                  "id": "XXkC-J5N-n6nr1KH)8nW",
+                                                  "fields": {
+                                                    "el_type": "active_element",
+                                                    "FIELDVALUE2": false,
+                                                    "browser_instance": {
+                                                      "id": "OiSetxeI5M;(|k%N*y`n",
+                                                      "name": "web_actions",
+                                                      "type": ""
+                                                    }
+                                                  },
+                                                  "inputs": {
+                                                    "xpath": {
+                                                      "shadow": {
+                                                        "type": "f_string",
+                                                        "id": "zDlv!;p2FlU%7J|)B`!-",
+                                                        "extraState": {},
+                                                        "fields": {
+                                                          "TEXT": ""
+                                                        }
+                                                      }
+                                                    },
+                                                    "tabs": {
+                                                      "shadow": {
+                                                        "type": "text",
+                                                        "fields": {
+                                                          "TEXT": ""
+                                                        }
+                                                      },
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "C2({i$X9zKx,K[AVKdXH",
+                                                        "fields": {
+                                                          "TEXT": "Ctrl + a"
+                                                        }
+                                                      }
+                                                    },
+                                                    "page_numb": {
+                                                      "shadow": {
+                                                        "type": "math_number",
+                                                        "fields": {
+                                                          "NUM": 0
+                                                        }
+                                                      },
+                                                      "block": {
+                                                        "type": "variables_get",
+                                                        "id": "}`JM!s7bc@lT^-o:.yD/",
+                                                        "fields": {
+                                                          "VAR": {
+                                                            "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                            "name": "tab_number",
+                                                            "type": ""
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "next": {
+                                                    "block": {
+                                                      "type": "control_delay_2",
+                                                      "id": "r^i,/+GQS$|fj-)cc#{a",
+                                                      "inputs": {
+                                                        "VALUE1": {
+                                                          "shadow": {
+                                                            "type": "math_number",
+                                                            "id": "Yrp1229W$3KvT@lZu4k:",
+                                                            "fields": {
+                                                              "NUM": 1
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "next": {
+                                                        "block": {
+                                                          "type": "web_hot_keys_4",
+                                                          "id": "yz*2e,Q|8t:^`51R7A0Z",
+                                                          "fields": {
+                                                            "el_type": "active_element",
+                                                            "FIELDVALUE2": false,
+                                                            "browser_instance": {
+                                                              "id": "OiSetxeI5M;(|k%N*y`n",
+                                                              "name": "web_actions",
+                                                              "type": ""
+                                                            }
+                                                          },
+                                                          "inputs": {
+                                                            "xpath": {
+                                                              "shadow": {
+                                                                "type": "f_string",
+                                                                "id": "H*)qjc,nU5DAQ;.vG@fk",
+                                                                "extraState": {},
+                                                                "fields": {
+                                                                  "TEXT": ""
+                                                                }
+                                                              }
+                                                            },
+                                                            "tabs": {
+                                                              "shadow": {
+                                                                "type": "text",
+                                                                "fields": {
+                                                                  "TEXT": ""
+                                                                }
+                                                              },
+                                                              "block": {
+                                                                "type": "text",
+                                                                "id": "e^`8+N|4lH@eG~%MyLi^",
+                                                                "fields": {
+                                                                  "TEXT": "Delete"
+                                                                }
+                                                              }
+                                                            },
+                                                            "page_numb": {
+                                                              "shadow": {
+                                                                "type": "math_number",
+                                                                "fields": {
+                                                                  "NUM": 0
+                                                                }
+                                                              },
+                                                              "block": {
+                                                                "type": "variables_get",
+                                                                "id": "DOf1V43$q@Z?XD?RExDO",
+                                                                "fields": {
+                                                                  "VAR": {
+                                                                    "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                                    "name": "tab_number",
+                                                                    "type": ""
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          },
+                                                          "next": {
+                                                            "block": {
+                                                              "type": "control_delay_2",
+                                                              "id": "dfWBZy^qo4A9wWCC[x`~",
+                                                              "inputs": {
+                                                                "VALUE1": {
+                                                                  "shadow": {
+                                                                    "type": "math_number",
+                                                                    "id": "N|mU$1QMVOXc56hxQ_8e",
+                                                                    "fields": {
+                                                                      "NUM": 1
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "next": {
+                                                                "block": {
+                                                                  "type": "web_input_to_browser_2",
+                                                                  "id": "}L/p6{6Q0JK=5qW0]:C!",
+                                                                  "fields": {
+                                                                    "el_type": "XPATH",
+                                                                    "checked": true,
+                                                                    "browser_instance": {
+                                                                      "id": "OiSetxeI5M;(|k%N*y`n",
+                                                                      "name": "web_actions",
+                                                                      "type": ""
+                                                                    }
+                                                                  },
+                                                                  "inputs": {
+                                                                    "xpath": {
+                                                                      "shadow": {
+                                                                        "type": "f_string",
+                                                                        "extraState": {},
+                                                                        "fields": {
+                                                                          "TEXT": ""
+                                                                        }
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "get_dict_value",
+                                                                        "id": "]2GUihmZ4Ru1,s?_-R@(",
+                                                                        "inputs": {
+                                                                          "VALUE1": {
+                                                                            "block": {
+                                                                              "type": "variables_get",
+                                                                              "id": "PLU:tVQ_*EBvxXqfx$Md",
+                                                                              "fields": {
+                                                                                "VAR": {
+                                                                                  "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                                                  "name": "xpath_1c",
+                                                                                  "type": ""
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          "VALUE2": {
+                                                                            "shadow": {
+                                                                              "type": "text",
+                                                                              "fields": {
+                                                                                "TEXT": ""
+                                                                              }
+                                                                            },
+                                                                            "block": {
+                                                                              "type": "text",
+                                                                              "id": "l#2m-oHD%$PXA*`Pk||7",
+                                                                              "fields": {
+                                                                                "TEXT": "filename_input"
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "text": {
+                                                                      "shadow": {
+                                                                        "type": "text",
+                                                                        "fields": {
+                                                                          "TEXT": ""
+                                                                        }
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "text_join",
+                                                                        "id": "h6G`2U4Tya2NxaltCXlg",
+                                                                        "extraState": {
+                                                                          "itemCount": 2
+                                                                        },
+                                                                        "inputs": {
+                                                                          "ADD0": {
+                                                                            "block": {
+                                                                              "type": "variables_get",
+                                                                              "id": "#ySBTf*=g2];p6yzO{HI",
+                                                                              "fields": {
+                                                                                "VAR": {
+                                                                                  "id": "gP9C@(9IwN~L|HwBC~PU",
+                                                                                  "name": "file_name",
+                                                                                  "type": ""
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          "ADD1": {
+                                                                            "block": {
+                                                                              "type": "text",
+                                                                              "id": "[MeO]rwsN=7F%zJx4vo!",
+                                                                              "fields": {
+                                                                                "TEXT": ".xlsx"
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "interval": {
+                                                                      "shadow": {
+                                                                        "type": "math_number",
+                                                                        "id": "M1Ems+$r!}UXGit*)Ue/",
+                                                                        "fields": {
+                                                                          "NUM": 0
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "page_numb": {
+                                                                      "shadow": {
+                                                                        "type": "math_number",
+                                                                        "fields": {
+                                                                          "NUM": 0
+                                                                        }
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "variables_get",
+                                                                        "id": "1HKZ6._^uNiJb-L:OPZo",
+                                                                        "fields": {
+                                                                          "VAR": {
+                                                                            "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                                            "name": "tab_number",
+                                                                            "type": ""
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  "next": {
+                                                                    "block": {
+                                                                      "type": "control_delay_2",
+                                                                      "id": "8F$cayzqPA*~`K:Sk7a0",
+                                                                      "inputs": {
+                                                                        "VALUE1": {
+                                                                          "shadow": {
+                                                                            "type": "math_number",
+                                                                            "id": "}D3+=Thb2}CtLVaZOy+R",
+                                                                            "fields": {
+                                                                              "NUM": 1
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "ELSE": {
+                                        "block": {
+                                          "type": "call_raise",
+                                          "id": "OX[~9$3y|x6;|-}TVG6w",
+                                          "inputs": {
+                                            "VALUE": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "fields": {
+                                                  "TEXT": ""
+                                                }
+                                              },
+                                              "block": {
+                                                "type": "text",
+                                                "id": "FnsN{9MIWz1^Oq_l?C{E",
+                                                "fields": {
+                                                  "TEXT": "Не прогрузилось поле ввода названия сохраняемого файла"
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "controls_if",
+                                        "id": "J|P4W|M6AK_+Mq?Yi/RU",
+                                        "extraState": {
+                                          "hasElse": true
+                                        },
+                                        "inputs": {
+                                          "IF0": {
+                                            "block": {
+                                              "type": "web_wait_for_element",
+                                              "id": "/$6iw2uUqc,YOj.rq(?{",
+                                              "fields": {
+                                                "el_type": "XPATH",
+                                                "browser_instance": {
+                                                  "id": "OiSetxeI5M;(|k%N*y`n",
+                                                  "name": "web_actions",
+                                                  "type": ""
+                                                }
+                                              },
+                                              "inputs": {
+                                                "xpath": {
+                                                  "shadow": {
+                                                    "type": "f_string",
+                                                    "extraState": {},
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "get_dict_value",
+                                                    "id": "p.,Hsc.lKTTS:S)(%n9b",
+                                                    "inputs": {
+                                                      "VALUE1": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": "qBZ%b1.6h.JiFG#VMaLz",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                              "name": "xpath_1c",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "VALUE2": {
+                                                        "shadow": {
+                                                          "type": "text",
+                                                          "fields": {
+                                                            "TEXT": ""
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "text",
+                                                          "id": "-T8eb1[67?mm6Lb+ROYM",
+                                                          "fields": {
+                                                            "TEXT": "ok_button"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "timeout": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "fields": {
+                                                      "NUM": 10
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "(FSNAlLK^%bg$0wyPM/9",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "^~m^O=*qmTWYNPGp;cRx",
+                                                        "name": "timeout",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "page_numb": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "fields": {
+                                                      "NUM": 0
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "vU6?+P(e.^kAJH(yF+2m",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                        "name": "tab_number",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "DO0": {
+                                            "block": {
+                                              "type": "web_click_element_2",
+                                              "id": "`tgc7yjBJ^W:9x,0]Y[e",
+                                              "fields": {
+                                                "el_type": "XPATH",
+                                                "FIELDVALUE0": false,
+                                                "FIELDVALUE1": false,
+                                                "browser_instance": {
+                                                  "id": "OiSetxeI5M;(|k%N*y`n",
+                                                  "name": "web_actions",
+                                                  "type": ""
+                                                }
+                                              },
+                                              "inputs": {
+                                                "xpath": {
+                                                  "shadow": {
+                                                    "type": "f_string",
+                                                    "extraState": {},
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "get_dict_value",
+                                                    "id": "cZCTE{4=rHpbma:MP`|3",
+                                                    "inputs": {
+                                                      "VALUE1": {
+                                                        "block": {
+                                                          "type": "variables_get",
+                                                          "id": ",n|~2`%Rbz7xJ**zSIvx",
+                                                          "fields": {
+                                                            "VAR": {
+                                                              "id": "{_{s#4z^3T;5XmQcjSf}",
+                                                              "name": "xpath_1c",
+                                                              "type": ""
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "VALUE2": {
+                                                        "shadow": {
+                                                          "type": "text",
+                                                          "fields": {
+                                                            "TEXT": ""
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "text",
+                                                          "id": "[)^M)Pn_g.{g..R0DAn3",
+                                                          "fields": {
+                                                            "TEXT": "ok_button"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "page_numb": {
+                                                  "shadow": {
+                                                    "type": "math_number",
+                                                    "fields": {
+                                                      "NUM": 0
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "variables_get",
+                                                    "id": "wZ,bBFTOJsJ1y/q,x2Nk",
+                                                    "fields": {
+                                                      "VAR": {
+                                                        "id": "-%kj.rFUYAGvEX1S$2;K",
+                                                        "name": "tab_number",
+                                                        "type": ""
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "ELSE": {
+                                            "block": {
+                                              "type": "call_raise",
+                                              "id": "EEZ%3)Bm(xwkI0b$n|6V",
+                                              "inputs": {
+                                                "VALUE": {
+                                                  "shadow": {
+                                                    "type": "text",
+                                                    "fields": {
+                                                      "TEXT": ""
+                                                    }
+                                                  },
+                                                  "block": {
+                                                    "type": "text",
+                                                    "id": "OgJ|6S.=Lpgo?U_R5QIP",
+                                                    "fields": {
+                                                      "TEXT": "Не прогрузилась кнопка \"ОК\" для подтверждения сохранения файла"
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "controls_if",
+                                            "id": "BdY6ER}.{d@@:sB)o`o[",
+                                            "extraState": {
+                                              "hasElse": true
+                                            },
+                                            "inputs": {
+                                              "IF0": {
+                                                "block": {
+                                                  "type": "file_trigger",
+                                                  "id": "9i{PSrZV%dLLzPT69Gm$",
+                                                  "fields": {
+                                                    "fieldsCount": "_",
+                                                    "wait": true,
+                                                    "time": 30
+                                                  },
+                                                  "inputs": {
+                                                    "path": {
+                                                      "shadow": {
+                                                        "type": "text",
+                                                        "fields": {
+                                                          "TEXT": ""
+                                                        }
+                                                      },
+                                                      "block": {
+                                                        "type": "text_join",
+                                                        "id": "2p]n0SKAbMiQ0gYRlDg6",
+                                                        "extraState": {
+                                                          "itemCount": 2
+                                                        },
+                                                        "inputs": {
+                                                          "ADD0": {
+                                                            "block": {
+                                                              "type": "get_system_constant",
+                                                              "id": "I*72(mK3Iu@B;1r9(u7f",
+                                                              "fields": {
+                                                                "FIELDVALUE1": "DOWNLOADS"
+                                                              }
+                                                            }
+                                                          },
+                                                          "ADD1": {
+                                                            "block": {
+                                                              "type": "text",
+                                                              "id": "1Zrp){h)eXI(@M6HjRuB",
+                                                              "fields": {
+                                                                "TEXT": "\\"
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "DO0": {
+                                                "block": {
+                                                  "type": "add_to_dict",
+                                                  "id": "3{7C?FImRWk;|zXPa,AG",
+                                                  "inputs": {
+                                                    "dict": {
+                                                      "block": {
+                                                        "type": "variables_get",
+                                                        "id": "69r[;{JAJN-R);#b-S4m",
+                                                        "fields": {
+                                                          "VAR": {
+                                                            "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                                            "name": "execution_result",
+                                                            "type": ""
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "key": {
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "UcX2O6fg6ai~W;YM*Mqo",
+                                                        "fields": {
+                                                          "TEXT": "message"
+                                                        }
+                                                      }
+                                                    },
+                                                    "value": {
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "tvVlf*f;)@H:F?XUb,w7",
+                                                        "fields": {
+                                                          "TEXT": "Сохранение списка из 1С-веб в Excel-файл на диск успешно выполнено"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "ELSE": {
+                                                "block": {
+                                                  "type": "add_to_dict",
+                                                  "id": "gmiwTFN`8wCFO.iSR??n",
+                                                  "inputs": {
+                                                    "dict": {
+                                                      "block": {
+                                                        "type": "variables_get",
+                                                        "id": "4K+l.?z.;uLm7}wDatz9",
+                                                        "fields": {
+                                                          "VAR": {
+                                                            "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                                            "name": "execution_result",
+                                                            "type": ""
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "key": {
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "6F^L)oI/QJv[TQ2.#8vW",
+                                                        "fields": {
+                                                          "TEXT": "message"
+                                                        }
+                                                      }
+                                                    },
+                                                    "value": {
+                                                      "block": {
+                                                        "type": "text",
+                                                        "id": "KA{(t9c8oB+^4FD(|tkG",
+                                                        "fields": {
+                                                          "TEXT": "Ошибка при сохранении списка из 1С-веб в Excel-файл на диск"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "next": {
+                                                    "block": {
+                                                      "type": "write_log",
+                                                      "id": "V:]p}G4SDloSP)H8ozFT",
+                                                      "fields": {
+                                                        "FIELDVALUE1": "error"
+                                                      },
+                                                      "inputs": {
+                                                        "VALUE1": {
+                                                          "shadow": {
+                                                            "type": "text",
+                                                            "fields": {
+                                                              "TEXT": ""
+                                                            }
+                                                          },
+                                                          "block": {
+                                                            "type": "text",
+                                                            "id": "}emJHQWg9]Us#4b%QIxX",
+                                                            "fields": {
+                                                              "TEXT": "Не удалось сохранить файл на диск в папку Загрузки"
+                                                            }
+                                                          }
+                                                        }
+                                                      },
+                                                      "next": {
+                                                        "block": {
+                                                          "type": "call_raise",
+                                                          "id": "H:FV5ybxJo,2u7AG?0yQ",
+                                                          "inputs": {
+                                                            "VALUE": {
+                                                              "shadow": {
+                                                                "type": "text",
+                                                                "fields": {
+                                                                  "TEXT": ""
+                                                                }
+                                                              },
+                                                              "block": {
+                                                                "type": "text",
+                                                                "id": "S+`4wSj:#iR1mS^cqEw`",
+                                                                "fields": {
+                                                                  "TEXT": "Не удалось сохранить файл на диск в папку Загрузки"
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "add_to_dict",
+                                                "id": "jFqS$D2fE0:YS)u|#h}=",
+                                                "inputs": {
+                                                  "dict": {
+                                                    "block": {
+                                                      "type": "variables_get",
+                                                      "id": "W0ZnqS,J-WTR@0W=6lpL",
+                                                      "fields": {
+                                                        "VAR": {
+                                                          "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                                          "name": "execution_result",
+                                                          "type": ""
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "key": {
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "q||Tu,Mq;T097zQ4?M^3",
+                                                      "fields": {
+                                                        "TEXT": "status"
+                                                      }
+                                                    }
+                                                  },
+                                                  "value": {
+                                                    "block": {
+                                                      "type": "text",
+                                                      "id": "#wiCe)GTMl.w!4w2])3[",
+                                                      "fields": {
+                                                        "TEXT": "success"
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "except": {
+            "block": {
+              "type": "group_block",
+              "id": "LWNa{:Jy?VPE88CvNvDJ",
+              "fields": {
+                "FIELDVALUE": "Обработка ошибки"
+              },
+              "inputs": {
+                "DO": {
+                  "block": {
+                    "type": "add_to_dict",
+                    "id": "$QjUBD[NuiJMaH@/?x~/",
+                    "inputs": {
+                      "dict": {
+                        "block": {
+                          "type": "variables_get",
+                          "id": "G!y)h2hM5R8m%OI/,~@X",
+                          "fields": {
+                            "VAR": {
+                              "id": ";UgE%tyG,[sxc:u;8/Z`",
+                              "name": "execution_result",
+                              "type": ""
+                            }
+                          }
+                        }
+                      },
+                      "key": {
+                        "block": {
+                          "type": "text",
+                          "id": "Tfd4(r0XFD58Z;CrBDjb",
+                          "fields": {
+                            "TEXT": "message"
+                          }
+                        }
+                      },
+                      "value": {
+                        "block": {
+                          "type": "text",
+                          "id": "a-+ORT]Lmq/,f5LoI)p9",
+                          "fields": {
+                            "TEXT": "Ошибка при сохранении списка из 1С-веб в Excel-файл на диск"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "add_to_dict",
+                        "id": "dhTF?oJ1bM8m}RK:|V:`",
+                        "inputs": {
+                          "dict": {
+                            "block": {
+                              "type": "variables_get",
+                              "id": "Z}8mJhLerjxvZ|C~|Z=_",
+                              "fields": {
+                                "VAR": {
+                                  "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                  "name": "execution_result",
+                                  "type": ""
+                                }
+                              }
+                            }
+                          },
+                          "key": {
+                            "block": {
+                              "type": "text",
+                              "id": ",Bk@5=HG#k`SB}Ao:w0J",
+                              "fields": {
+                                "TEXT": "status"
+                              }
+                            }
+                          },
+                          "value": {
+                            "block": {
+                              "type": "text",
+                              "id": "QXg]{,Z4ygf(y?iPzGIe",
+                              "fields": {
+                                "TEXT": "error"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "add_to_dict",
+                            "id": "CFG*yGqgOH4+(Hq*~-Pp",
+                            "inputs": {
+                              "dict": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "#Odu_q73jv(/TUC$G$hK",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": ";UgE%tyG,[sxc:u;8/Z`",
+                                      "name": "execution_result",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              },
+                              "key": {
+                                "block": {
+                                  "type": "text",
+                                  "id": ";VJp7o;52CyR)a/+G3)0",
+                                  "fields": {
+                                    "TEXT": "error_description"
+                                  }
+                                }
+                              },
+                              "value": {
+                                "block": {
+                                  "type": "variables_get",
+                                  "id": "@},a:OIFO%}T*wn7Xk8/",
+                                  "fields": {
+                                    "VAR": {
+                                      "id": "[cmd(KS@+4hF_+[=@%!E",
+                                      "name": "error_description",
+                                      "type": ""
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "write_log",
+                                "id": ".QpI)8+bd=#Z-U`GH#12",
+                                "fields": {
+                                  "FIELDVALUE1": "error"
+                                },
+                                "inputs": {
+                                  "VALUE1": {
+                                    "shadow": {
+                                      "type": "text",
+                                      "fields": {
+                                        "TEXT": ""
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "variables_get",
+                                      "id": "~T)-~gmzI1R7q~8(GGr3",
+                                      "fields": {
+                                        "VAR": {
+                                          "id": "[cmd(KS@+4hF_+[=@%!E",
+                                          "name": "error_description",
+                                          "type": ""
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "error_description": {
+            "block": {
+              "type": "variables_get",
+              "id": "Xv5^@oV/;qvOYJK~n{b;",
+              "fields": {
+                "VAR": {
+                  "id": "[cmd(KS@+4hF_+[=@%!E",
+                  "name": "error_description",
+                  "type": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "RETURN": {
+      "block": {
+        "type": "variables_get",
+        "id": "Bqy]({kPzo581M|D4cA3",
+        "fields": {
+          "VAR": {
+            "id": ";UgE%tyG,[sxc:u;8/Z`",
+            "name": "execution_result",
+            "type": ""
+          }
+        }
+      }
+    }
+  }
+}

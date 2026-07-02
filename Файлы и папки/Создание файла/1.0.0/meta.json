@@ -1,0 +1,7 @@
+{
+  "name": "Создание файла",
+  "description": "Шаблон для безопасного создания файла на диске",
+  "studio_version": "3.0.0",
+  "author": "Puzzle Team",
+  "dependencies": []
+}
